@@ -424,10 +424,10 @@
         "NF-02"
       ],
       "story": "Manual checks miss regressions. Automated tests on both locales and themes keep menu, filters and cards working and accessible.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T15:40:00.000Z",
+      "finishedAt": "2026-12-13T15:40:00.000Z"
     },
     {
       "id": "T-6.3",
