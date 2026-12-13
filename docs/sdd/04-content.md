@@ -23,10 +23,13 @@ Facts card: Campinas - SP · Inglês intermediário · ADS (FAC IV / Anhanguera)
 
 ## Numbers
 
+App names behind "5+ apps" are internal info (see CLAUDE.md) and are **not** listed in this section.
+
 | Value | PT-BR caption | EN caption | Context |
 |-------|---------------|-----------|---------|
 | 8+ | anos em mobile | years in mobile | React Native · Flutter |
-| 200 mil+ | cartões virtuais emitidos | virtual cards issued | Casas Bahia Pay |
+| 5+ | apps publicados nas lojas | apps published to the stores | Google Play · App Store |
+| 2+ | integrações com Native Modules | Native Module integrations | Android (Java) · maquininha PagSeguro e boot |
 | 10.000+ / 10,000+ | itens no carrinho, com filtro por metadados | cart items, filtered by metadata | Fieldy |
 | 22 dias → 5 min | relatório crítico automatizado | critical report automated | Rhemasystem · VB.NET + SQL Server |
 

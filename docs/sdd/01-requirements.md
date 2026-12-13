@@ -59,7 +59,7 @@ Each requirement has acceptance criteria (AC). A task is done when its ACs pass.
 - AC2: Side facts: location, English level, education, domains worked (fintech, sales force, HR, logistics, security, social impact).
 
 ### R-06 · Numbers
-- AC1: Four stats: **8+ anos em mobile** · **200 mil+ cartões virtuais emitidos** · **10.000+ itens no carrinho** · **22 dias → 5 minutos**.
+- AC1: Five stats: **8+ anos em mobile** · **5+ apps publicados nas lojas** · **2+ integrações com Native Modules** · **10.000+ itens no carrinho** · **22 dias → 5 minutos**.
 - AC2: Each stat has a one-line caption with its context (company/project).
 - AC3: Count-up animation runs once when visible; final value is in the HTML (readable without JS and by screen readers).
 

@@ -41,6 +41,7 @@ Task status lives in [`tasks.json`](tasks.json) (versioned with the repo). Edit 
 | 2026-12-12 | Say **"pipeline com LLM (n8n + Ollama)"**, not RAG | The flow has no retrieval step. |
 | 2026-12-12 | Keep **"8+ anos em mobile"** | Mobile (React Native) since 2018. |
 | 2026-12-12 | Repo creation and Pages setup (T-0.3) done **at the end** | Start coding now; CI workflow is written but first deploy waits for the repo. |
+| 2026-12-13 | Numbers: drop Casas Bahia Pay; add **5+ apps nas lojas** and **2+ integrações com Native Modules** (5 stats) | Alisson's request; app names stay internal. |
 | 2026-12-12 | Local task-board tool dropped | Status edited directly in `tasks.json`. |
 
 ## Open items

@@ -3,7 +3,8 @@
  * live in `src/translations/sections/numbers.ts`, keyed by id.
  */
 
-export type CountStatId = "mobileYears" | "virtualCards" | "cartItems";
+export type CountStatId =
+  "mobileYears" | "storeApps" | "nativeIntegrations" | "cartItems";
 export type BeforeAfterStatId = "reportTime";
 
 export type NumberStat =
@@ -14,7 +15,8 @@ export type NumberStat =
 
 export const numbers: NumberStat[] = [
   { kind: "count", id: "mobileYears", value: 8 },
-  { kind: "count", id: "virtualCards", value: 200 },
+  { kind: "count", id: "storeApps", value: 5 },
+  { kind: "count", id: "nativeIntegrations", value: 2 },
   { kind: "count", id: "cartItems", value: 10000 },
   { kind: "beforeAfter", id: "reportTime" },
 ];

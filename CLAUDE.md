@@ -28,7 +28,7 @@ Site de portfólio pessoal para atrair vagas de **Senior Software Engineer / Sen
 
 1. **Hero**: nome, "Senior Software Engineer · Mobile · Fullstack · IA", CTA para contato e LinkedIn
 2. **Sobre**: texto abaixo
-3. **Números**: 8+ anos em mobile · 200 mil+ cartões emitidos (Casas Bahia Pay) · 10.000+ itens no carrinho (Fieldy) · 22 dias → 5 minutos
+3. **Números**: 8+ anos em mobile · 5+ apps publicados nas lojas · 2+ integrações com Native Modules · 10.000+ itens no carrinho (Fieldy) · 22 dias → 5 minutos
 4. **Projetos**: cards com contexto, desafio, solução, stack e links das lojas
 5. **Experiência**: linha do tempo 2009 → hoje
 6. **Competências**: por área
@@ -145,3 +145,9 @@ Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asteris
 - Tema: segue o sistema, escuro como padrão; toggle claro/escuro.
 - Currículo em PDF para download; o telefone pode ficar no PDF (as páginas do site não mostram telefone).
 - GitHub: usuário `alzo91`. LinkedIn confirmado. "8+ anos em mobile" mantido (React Native desde 2018).
+
+## Números: informação interna (2026-12-13)
+
+- "5+ apps publicados nas lojas": Pontualle Mobile, Rondaweb Patrol, ControlKM, Fieldy, Connectacidade (freela), app da Untapped Solution, Casas Bahia Pay e outros. **Não listar os nomes no site**; só o número.
+- "2+ integrações com Native Modules": maquininha PagSeguro (Fieldy) e início automático no boot (Rondaweb Patrol).
+- Casas Bahia Pay saiu da seção Números (continua no card de projeto e na experiência).

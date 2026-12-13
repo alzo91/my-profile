@@ -121,15 +121,14 @@ Desktop 1280 px wireframes; mobile notes below each.
 ### 3.4 Numbers
 
 ```
-│  ┌──────────┐ ┌──────────────┐ ┌──────────────┐ ┌────────────────────┐   │
-│  │ 8+       │ │ 200 mil+     │ │ 10.000+      │ │ 22 dias → 5 min    │   │
-│  │ anos em  │ │ cartões      │ │ itens no     │ │ relatório crítico  │   │
-│  │ mobile   │ │ virtuais     │ │ carrinho     │ │ automatizado       │   │
-│  │          │ │ Casas Bahia  │ │ Fieldy       │ │ Rhemasystem        │   │
-│  └──────────┘ └──────────────┘ └──────────────┘ └────────────────────┘   │
+│  ┌────────┐ ┌──────────┐ ┌──────────────┐ ┌──────────┐ ┌──────────────┐  │
+│  │ 8+     │ │ 5+       │ │ 2+           │ │ 10.000+  │ │ 22 dias →    │  │
+│  │ anos em│ │ apps nas │ │ integrações  │ │ itens no │ │ 5 min        │  │
+│  │ mobile │ │ lojas    │ │ Native Mod.  │ │ carrinho │ │ relatório    │  │
+│  └────────┘ └──────────┘ └──────────────┘ └──────────┘ └──────────────┘  │
 ```
 - Numbers in Space Grotesk 48 px, amber; caption muted; context in mono.
-- Mobile: 2×2 grid.
+- Mobile: 2 columns, last card spans both. From 768 px: 3 + 2, the before→after card spans two columns.
 
 ### 3.5 Projects
 

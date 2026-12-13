@@ -51,11 +51,11 @@ export function Numbers({ locale, dict }: SectionProps) {
           03 · {t.eyebrow}
         </h2>
       </Reveal>
-      <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+      <ul className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3">
         {numbers.map((stat, i) => {
           const text = t.items[stat.id];
           return (
-            <li key={stat.id}>
+            <li key={stat.id} className="last:col-span-2">
               <Reveal index={i} className="h-full">
                 <Card className="flex h-full flex-col p-4 sm:p-6">
                   <p className={valueClass}>

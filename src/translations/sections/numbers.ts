@@ -31,10 +31,15 @@ export const pt: NumbersDict = {
       caption: "anos em mobile",
       context: "React Native · Flutter",
     },
-    virtualCards: {
-      suffix: " mil+",
-      caption: "cartões virtuais emitidos",
-      context: "Casas Bahia Pay",
+    storeApps: {
+      suffix: "+",
+      caption: "apps publicados nas lojas",
+      context: "Google Play · App Store",
+    },
+    nativeIntegrations: {
+      suffix: "+",
+      caption: "integrações com Native Modules",
+      context: "Android (Java) · maquininha PagSeguro e boot",
     },
     cartItems: {
       suffix: "+",
@@ -59,10 +64,15 @@ export const en: typeof pt = {
       caption: "years in mobile",
       context: "React Native · Flutter",
     },
-    virtualCards: {
-      suffix: "k+",
-      caption: "virtual cards issued",
-      context: "Casas Bahia Pay",
+    storeApps: {
+      suffix: "+",
+      caption: "apps published to the stores",
+      context: "Google Play · App Store",
+    },
+    nativeIntegrations: {
+      suffix: "+",
+      caption: "Native Module integrations",
+      context: "Android (Java) · PagSeguro terminal and boot",
     },
     cartItems: {
       suffix: "+",
