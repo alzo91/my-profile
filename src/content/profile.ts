@@ -1,3 +1,5 @@
+import { basePath, withBase } from "@/utils/base-path";
+
 /** Language-neutral personal facts. Copy that people read lives in src/translations. */
 export const profile = {
   name: "Alisson Zotarelli",
@@ -5,8 +7,9 @@ export const profile = {
   email: "alzo.zotarelli@gmail.com",
   linkedin: "https://www.linkedin.com/in/alisson-zotarelli",
   githubUser: "alzo91",
-  siteUrl: "https://alzo91.github.io",
-  resumePath: "/resume/alisson-zotarelli-cv-pt-br.pdf",
+  /** Absolute URL of the site root, base path included, no trailing slash. */
+  siteUrl: `https://alzo91.github.io${basePath}`,
+  resumePath: withBase("/resume/alisson-zotarelli-cv-pt-br.pdf"),
   location: "Campinas - SP",
 } as const;
 

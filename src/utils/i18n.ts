@@ -1,3 +1,5 @@
+import { withBase } from "@/utils/base-path";
+
 export const locales = ["pt-br", "en"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "pt-br";
@@ -16,9 +18,14 @@ export function otherLocale(locale: Locale): Locale {
   return locale === "pt-br" ? "en" : "pt-br";
 }
 
-/** Path of the home page in a locale, e.g. "/pt-br/". */
+/** Path of the home page in a locale, e.g. "/pt-br/". Without base path: for next/link and siteUrl joins. */
 export function localePath(locale: Locale): string {
   return `/${locale}/`;
+}
+
+/** Same as `localePath`, base path included: for raw <a href> and scripts. */
+export function localeHref(locale: Locale): string {
+  return withBase(localePath(locale));
 }
 
 /** Formats a "YYYY-MM" string as "dez/2025" (pt) or "Dec 2025" (en). */

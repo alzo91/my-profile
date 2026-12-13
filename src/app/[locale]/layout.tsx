@@ -24,6 +24,9 @@ export const viewport: Viewport = {
   ],
 };
 
+/** Absolute URL under the site (base path included); metadataBase would drop the sub-path. */
+const abs = (path: string) => `${profile.siteUrl}${path}`;
+
 export async function generateMetadata({
   params,
 }: LayoutProps<"/[locale]">): Promise<Metadata> {
@@ -31,19 +34,19 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const { meta } = getDictionary(locale).common;
   return {
-    metadataBase: new URL(profile.siteUrl),
+    metadataBase: new URL(`${profile.siteUrl}/`),
     title: meta.title,
     description: meta.description,
     openGraph: {
       type: "profile",
-      url: localePath(locale),
+      url: abs(localePath(locale)),
       siteName: profile.name,
       title: meta.title,
       description: meta.description,
       locale: localeTags[locale].replace("-", "_"),
       images: [
         {
-          url: `/og/og-${locale}.png`,
+          url: abs(`/og/og-${locale}.png`),
           width: 1200,
           height: 630,
           alt: meta.title,
@@ -54,14 +57,14 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: meta.title,
       description: meta.description,
-      images: [`/og/og-${locale}.png`],
+      images: [abs(`/og/og-${locale}.png`)],
     },
     alternates: {
-      canonical: localePath(locale),
+      canonical: abs(localePath(locale)),
       languages: {
-        "pt-BR": localePath("pt-br"),
-        "en-US": localePath("en"),
-        "x-default": localePath("pt-br"),
+        "pt-BR": abs(localePath("pt-br")),
+        "en-US": abs(localePath("en")),
+        "x-default": abs(localePath("pt-br")),
       },
     },
   };
