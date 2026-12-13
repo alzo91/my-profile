@@ -1,6 +1,6 @@
 # Progress log
 
-Where the build stands, what's left, and the questions still open. Read this first when picking the work back up.
+Where the build stands, what's left, and the questions still open. Read this first when picking the work back up. How deploys work: [`docs/DEPLOY.md`](../DEPLOY.md).
 Task status lives in [`tasks.json`](tasks.json); decisions in the [README](README.md#decision-log).
 
 _Last session: 2026-12-13. Live at **https://alzo91.github.io/my-profile/** (deploys on every merge to `main`)._
