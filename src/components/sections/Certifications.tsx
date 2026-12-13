@@ -26,7 +26,6 @@ export function Certifications({ dict }: SectionProps) {
                 href={cert.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${cert.title}, ${meta} (${newTab})`}
                 className="group flex flex-1 items-start justify-between gap-3 rounded-(--radius-card) border border-border bg-surface p-4 shadow-(--shadow-card) transition-colors duration-150 hover:border-accent/40"
               >
                 <span>
@@ -36,6 +35,8 @@ export function Certifications({ dict }: SectionProps) {
                   <span className="mt-1 block font-mono text-xs text-muted">
                     {meta}
                   </span>
+                  {/* Name comes from the visible text (WCAG 2.5.3), plus the new-tab hint. */}
+                  <span className="sr-only"> ({newTab})</span>
                 </span>
                 <ArrowUpRight
                   aria-hidden

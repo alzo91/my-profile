@@ -54,7 +54,7 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 ## Phase 6 · SEO, quality, launch
 
 - [x] T-6.1 Metadata per locale, OG images, JSON-LD Person, sitemap, robots. → NF-03
-- [ ] T-6.2 Playwright smoke (both locales, both themes, menu, filters, expand) + axe. → NF-02
+- [x] T-6.2 Playwright smoke (both locales, both themes, menu, filters, expand) + axe. → NF-02
 - [ ] T-6.3 Lighthouse CI budgets in the workflow. → NF-01, NF-02, NF-03
 - [ ] T-6.4 Responsive pass at 360 / 390 / 768 / 1024 / 1280 / 1440. → NF-05
 - [ ] T-6.5 Content review by Alisson (PT and EN), then launch and add the URL to LinkedIn.
