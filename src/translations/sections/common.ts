@@ -21,6 +21,7 @@ export const pt = {
     openMenu: "Abrir menu",
     closeMenu: "Fechar menu",
     mainLabel: "Navegação principal",
+    home: "Início",
   },
   skipLink: "Pular para o conteúdo",
   theme: {
@@ -36,6 +37,7 @@ export const pt = {
   },
   footer: {
     builtWith: "Feito com Next.js · Tailwind · hospedado no GitHub Pages",
+    preferences: "Preferências",
   },
   external: {
     newTab: "abre em nova aba",
@@ -66,6 +68,7 @@ export const en: typeof pt = {
     openMenu: "Open menu",
     closeMenu: "Close menu",
     mainLabel: "Main navigation",
+    home: "Home",
   },
   skipLink: "Skip to content",
   theme: {
@@ -81,6 +84,7 @@ export const en: typeof pt = {
   },
   footer: {
     builtWith: "Built with Next.js · Tailwind · hosted on GitHub Pages",
+    preferences: "Preferences",
   },
   external: {
     newTab: "opens in a new tab",

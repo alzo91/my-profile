@@ -129,10 +129,10 @@
         "R-03"
       ],
       "story": "Hardcoded colors make two themes hard to maintain and easy to break contrast. Tokens give one source for color, and checking them guarantees readable text in both themes.",
-      "status": "doing",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T01:30:00.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-2.2",
@@ -142,10 +142,10 @@
         "R-03"
       ],
       "story": "Visitors expect the site to respect their system theme, and a wrong theme flashing on load looks broken. This sets the right theme before paint and remembers the choice.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-2.3",
@@ -156,10 +156,10 @@
         "NF-04"
       ],
       "story": "Sections would repeat the same markup and styles. Shared, accessible primitives keep the page consistent and make sections fast to build.",
-      "status": "doing",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T01:30:00.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-2.4",
@@ -193,10 +193,10 @@
         "R-02"
       ],
       "story": "Text spread inside components is hard to translate and review. Dictionaries keep all copy in one place per language.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-3.3",
@@ -206,10 +206,10 @@
         "NF-07"
       ],
       "story": "Projects, jobs and skills change over time. Keeping them as typed data means updating the portfolio never requires touching components, and the test catches a missing translation.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-3.4",
@@ -219,10 +219,10 @@
         "R-02"
       ],
       "story": "Switching language should not throw the visitor back to the top, and search engines need to know both versions exist.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.1",
@@ -233,10 +233,10 @@
         "R-13"
       ],
       "story": "A long single page needs a way to jump between sections on desktop and mobile, including for keyboard users.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.2",
@@ -246,10 +246,10 @@
         "R-04"
       ],
       "story": "Recruiters decide in seconds. The hero states who Alisson is and shows the code → web → mobile → AI → cloud story at a glance, with a clear call to contact.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.3",
@@ -259,10 +259,10 @@
         "R-05"
       ],
       "story": "Gives the short narrative behind the title: mobile specialist with fullstack reach and AI in the workflow, plus key facts like location and English level.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.4",
@@ -272,10 +272,10 @@
         "R-06"
       ],
       "story": "Claims are weaker than numbers. Four concrete results prove impact quickly.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.5",
@@ -285,10 +285,10 @@
         "R-07"
       ],
       "story": "The strongest proof is real apps in the stores. Cards with store links and an expandable context/challenge/solution let both recruiters and tech leads get the depth they want.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.6",
@@ -298,10 +298,10 @@
         "R-08"
       ],
       "story": "A career since 2009 is long to read. A timeline with eras shows the progression to mobile and fullstack + AI without burying recent work.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.7",
@@ -311,10 +311,10 @@
         "R-09"
       ],
       "story": "Recruiters scan for keywords. Grouped chips make the stack easy to scan, with Mobile, Backend and AI first.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.8",
@@ -324,10 +324,10 @@
         "R-10"
       ],
       "story": "Applied AI is one of the three core messages. This section shows concretely how AI is used, including the n8n + local LLM pipeline.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.9",
@@ -337,10 +337,10 @@
         "R-11"
       ],
       "story": "Backs the architecture skills (DDD, hexagonal, SOLID) with verifiable certificates.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-4.10",
@@ -350,10 +350,10 @@
         "R-12"
       ],
       "story": "The goal of the site is a conversation. Contact must be one click away without a backend form, and without exposing the phone number.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-5.1",
@@ -361,10 +361,10 @@
       "title": "Section reveals and staggers",
       "requirements": [],
       "story": "Content appearing all at once feels flat. Light reveals guide the eye through the page without slowing reading.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-5.2",
@@ -372,10 +372,10 @@
       "title": "Hero line flow, AI core pulse, pipeline dash travel",
       "requirements": [],
       "story": "Subtle motion on the illustrations brings the identity to life and connects the hero to the AI section.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T02:30:00.000Z",
+      "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
       "id": "T-5.3",
@@ -398,9 +398,9 @@
         "NF-03"
       ],
       "story": "Links shared on LinkedIn and found on Google need a good title, description and preview image in the right language.",
-      "status": "pending",
+      "status": "doing",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T02:30:00.000Z",
       "finishedAt": null
     },
     {

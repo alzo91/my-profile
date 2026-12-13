@@ -8,6 +8,7 @@ import { profile } from "@/content/profile";
 import { getDictionary } from "@/translations";
 import { fontVariables } from "@/theme/fonts";
 import { themeScript } from "@/theme/theme-script";
+import { jsonLdScript, personJsonLd } from "@/utils/seo";
 import { isLocale, localePath, localeTags, locales } from "@/utils/i18n";
 
 export const dynamicParams = false;
@@ -33,6 +34,28 @@ export async function generateMetadata({
     metadataBase: new URL(profile.siteUrl),
     title: meta.title,
     description: meta.description,
+    openGraph: {
+      type: "profile",
+      url: localePath(locale),
+      siteName: profile.name,
+      title: meta.title,
+      description: meta.description,
+      locale: localeTags[locale].replace("-", "_"),
+      images: [
+        {
+          url: `/og/og-${locale}.png`,
+          width: 1200,
+          height: 630,
+          alt: meta.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: meta.title,
+      description: meta.description,
+      images: [`/og/og-${locale}.png`],
+    },
     alternates: {
       canonical: localePath(locale),
       languages: {
@@ -61,6 +84,12 @@ export default async function LocaleLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: jsonLdScript(personJsonLd(locale, dict)),
+          }}
+        />
       </head>
       <body className="min-h-dvh bg-dot-grid antialiased">
         <SkipLink label={dict.common.skipLink} />
