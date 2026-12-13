@@ -1,0 +1,525 @@
+{
+  "phases": [
+    {
+      "id": "0",
+      "name": "Before coding"
+    },
+    {
+      "id": "1",
+      "name": "Foundation"
+    },
+    {
+      "id": "2",
+      "name": "Design system"
+    },
+    {
+      "id": "3",
+      "name": "i18n and content"
+    },
+    {
+      "id": "4",
+      "name": "Layout and sections"
+    },
+    {
+      "id": "5",
+      "name": "Motion polish"
+    },
+    {
+      "id": "6",
+      "name": "SEO, quality, launch"
+    },
+    {
+      "id": "v2",
+      "name": "v2 candidates"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T-0.1",
+      "phase": "0",
+      "title": "Answer the open items (GitHub username, LinkedIn URL, RAG wording, 8+ vs 9+)",
+      "requirements": [],
+      "story": "The site URL, the base path, the contact links and part of the copy depend on these answers. Answering them first avoids rework in the config and the content.",
+      "status": "done",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T01:00:00.000Z",
+      "finishedAt": "2026-12-13T01:00:00.000Z"
+    },
+    {
+      "id": "T-0.2",
+      "phase": "0",
+      "title": "Copy the resume PDF to public/resume/ (phone allowed in the PDF)",
+      "requirements": [
+        "R-12"
+      ],
+      "story": "The site offers the resume for download, and the current PDF exposes the phone number. A public version without it keeps the download and protects privacy.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-0.3",
+      "phase": "0",
+      "title": "Create the GitHub repository and enable Pages with GitHub Actions",
+      "requirements": [
+        "NF-06"
+      ],
+      "story": "There is no place to publish the site yet. The repository with Pages turned on is where every later deploy lands.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-1.1",
+      "phase": "1",
+      "title": "Scaffold Next.js (App Router, TS strict, Tailwind, ESLint, Prettier) with the agreed folders",
+      "requirements": [],
+      "story": "There is no code base yet. A clean scaffold with the structure from 03-architecture gives every next task a known place to put its files.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-1.2",
+      "phase": "1",
+      "title": "Static export config (output export, unoptimized images, .nojekyll, basePath if needed)",
+      "requirements": [
+        "NF-06"
+      ],
+      "story": "GitHub Pages only serves static files. Without this config the build would need a server and the _next folder would not be served.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-1.3",
+      "phase": "1",
+      "title": "CI workflow: lint, typecheck, test, build, deploy to Pages",
+      "requirements": [
+        "NF-06"
+      ],
+      "story": "Manual deploys are slow and error-prone. Proving the pipeline with a hello page early means every merge to main is published automatically and safely.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-1.4",
+      "phase": "1",
+      "title": "Load fonts with next/font (Space Grotesk, Inter, JetBrains Mono)",
+      "requirements": [
+        "NF-01"
+      ],
+      "story": "Fonts from a CDN add requests and layout shift. Self-hosted fonts keep the brand typography without hurting performance.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-2.1",
+      "phase": "2",
+      "title": "Design tokens for dark and light, verified for WCAG AA",
+      "requirements": [
+        "R-03"
+      ],
+      "story": "Hardcoded colors make two themes hard to maintain and easy to break contrast. Tokens give one source for color, and checking them guarantees readable text in both themes.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-2.2",
+      "phase": "2",
+      "title": "Theme pre-paint script and ThemeToggle (system, dark fallback, persisted)",
+      "requirements": [
+        "R-03"
+      ],
+      "story": "Visitors expect the site to respect their system theme, and a wrong theme flashing on load looks broken. This sets the right theme before paint and remembers the choice.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-2.3",
+      "phase": "2",
+      "title": "UI primitives: Container, SectionHeader, Button, Chip, Card, StoreLink, CopyButton, Reveal",
+      "requirements": [
+        "NF-02",
+        "NF-04"
+      ],
+      "story": "Sections would repeat the same markup and styles. Shared, accessible primitives keep the page consistent and make sections fast to build.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-2.4",
+      "phase": "2",
+      "title": "Dot-grid background and dashed connector styles",
+      "requirements": [],
+      "story": "The visual identity comes from the LinkedIn cover. Reusable grid and dashed-line styles carry that identity across hero, timeline and AI pipeline.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-3.1",
+      "phase": "3",
+      "title": "Locale routing ([locale] + generateStaticParams) and root language redirect",
+      "requirements": [
+        "R-02"
+      ],
+      "story": "The site must serve PT-BR and EN without a server. Static locale routes plus a small redirect on / send each visitor to their language.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-3.2",
+      "phase": "3",
+      "title": "Dictionaries pt-BR.ts and en-US.ts with all copy from 04-content",
+      "requirements": [
+        "R-02"
+      ],
+      "story": "Text spread inside components is hard to translate and review. Dictionaries keep all copy in one place per language.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-3.3",
+      "phase": "3",
+      "title": "Content data files and key-parity unit test",
+      "requirements": [
+        "NF-07"
+      ],
+      "story": "Projects, jobs and skills change over time. Keeping them as typed data means updating the portfolio never requires touching components, and the test catches a missing translation.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-3.4",
+      "phase": "3",
+      "title": "LocaleSwitch preserving the anchor, plus lang and hreflang",
+      "requirements": [
+        "R-02"
+      ],
+      "story": "Switching language should not throw the visitor back to the top, and search engines need to know both versions exist.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.1",
+      "phase": "4",
+      "title": "Header (sticky, active section), MobileMenu, Footer, SkipLink",
+      "requirements": [
+        "R-01",
+        "R-13"
+      ],
+      "story": "A long single page needs a way to jump between sections on desktop and mobile, including for keyboard users.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.2",
+      "phase": "4",
+      "title": "Hero and HeroIllustration SVG (desktop full, mobile compact)",
+      "requirements": [
+        "R-04"
+      ],
+      "story": "Recruiters decide in seconds. The hero states who Alisson is and shows the code → web → mobile → AI → cloud story at a glance, with a clear call to contact.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.3",
+      "phase": "4",
+      "title": "About section",
+      "requirements": [
+        "R-05"
+      ],
+      "story": "Gives the short narrative behind the title: mobile specialist with fullstack reach and AI in the workflow, plus key facts like location and English level.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.4",
+      "phase": "4",
+      "title": "Numbers with count-up",
+      "requirements": [
+        "R-06"
+      ],
+      "story": "Claims are weaker than numbers. Four concrete results prove impact quickly.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.5",
+      "phase": "4",
+      "title": "Projects: featured cards, grid, expand in place, filters",
+      "requirements": [
+        "R-07"
+      ],
+      "story": "The strongest proof is real apps in the stores. Cards with store links and an expandable context/challenge/solution let both recruiters and tech leads get the depth they want.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.6",
+      "phase": "4",
+      "title": "Experience timeline with eras and collapsed early career",
+      "requirements": [
+        "R-08"
+      ],
+      "story": "A career since 2009 is long to read. A timeline with eras shows the progression to mobile and fullstack + AI without burying recent work.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.7",
+      "phase": "4",
+      "title": "Skills groups",
+      "requirements": [
+        "R-09"
+      ],
+      "story": "Recruiters scan for keywords. Grouped chips make the stack easy to scan, with Mobile, Backend and AI first.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.8",
+      "phase": "4",
+      "title": "AI in engineering section and AiPipeline SVG",
+      "requirements": [
+        "R-10"
+      ],
+      "story": "Applied AI is one of the three core messages. This section shows concretely how AI is used, including the n8n + local LLM pipeline.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.9",
+      "phase": "4",
+      "title": "Certifications",
+      "requirements": [
+        "R-11"
+      ],
+      "story": "Backs the architecture skills (DDD, hexagonal, SOLID) with verifiable certificates.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.10",
+      "phase": "4",
+      "title": "Contact with copy e-mail",
+      "requirements": [
+        "R-12"
+      ],
+      "story": "The goal of the site is a conversation. Contact must be one click away without a backend form, and without exposing the phone number.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-5.1",
+      "phase": "5",
+      "title": "Section reveals and staggers",
+      "requirements": [],
+      "story": "Content appearing all at once feels flat. Light reveals guide the eye through the page without slowing reading.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-5.2",
+      "phase": "5",
+      "title": "Hero line flow, AI core pulse, pipeline dash travel",
+      "requirements": [],
+      "story": "Subtle motion on the illustrations brings the identity to life and connects the hero to the AI section.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-5.3",
+      "phase": "5",
+      "title": "Reduced-motion audit",
+      "requirements": [
+        "NF-04"
+      ],
+      "story": "Some visitors get sick or distracted by motion. Everything must become static when the system asks for reduced motion.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.1",
+      "phase": "6",
+      "title": "Metadata per locale, OG images, JSON-LD Person, sitemap, robots",
+      "requirements": [
+        "NF-03"
+      ],
+      "story": "Links shared on LinkedIn and found on Google need a good title, description and preview image in the right language.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.2",
+      "phase": "6",
+      "title": "Playwright smoke tests and axe accessibility checks",
+      "requirements": [
+        "NF-02"
+      ],
+      "story": "Manual checks miss regressions. Automated tests on both locales and themes keep menu, filters and cards working and accessible.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.3",
+      "phase": "6",
+      "title": "Lighthouse CI budgets",
+      "requirements": [
+        "NF-01",
+        "NF-02",
+        "NF-03"
+      ],
+      "story": "A slow portfolio contradicts the message of a senior engineer. Budgets in CI stop performance or accessibility from silently degrading.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.4",
+      "phase": "6",
+      "title": "Responsive pass at 360 / 390 / 768 / 1024 / 1280 / 1440",
+      "requirements": [
+        "NF-05"
+      ],
+      "story": "Many recruiters open links on the phone. The layout must read well on every common width with no horizontal scroll.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.5",
+      "phase": "6",
+      "title": "Content review (PT and EN) and launch",
+      "requirements": [],
+      "story": "Typos or wrong facts hurt credibility. A final review by Alisson, then publishing and linking from LinkedIn, puts the portfolio to work.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-v2.1",
+      "phase": "v2",
+      "title": "Custom domain (e.g. alissonzotarelli.dev)",
+      "requirements": [],
+      "story": "A personal domain is easier to remember and looks more professional than github.io.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-v2.2",
+      "phase": "v2",
+      "title": "Project detail pages with screenshots (if authorized)",
+      "requirements": [],
+      "story": "Some projects deserve more depth than a card, and dedicated pages can be shared and indexed on their own.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-v2.3",
+      "phase": "v2",
+      "title": "GitHub repositories / side projects section",
+      "requirements": [],
+      "story": "Public code lets engineers evaluate code quality directly, once there are repositories to show.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-v2.4",
+      "phase": "v2",
+      "title": "EN resume PDF",
+      "requirements": [],
+      "story": "International recruiters need the resume in English.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-v2.5",
+      "phase": "v2",
+      "title": "Cookie-less analytics",
+      "requirements": [],
+      "story": "Knowing which sections and projects get attention helps improve the portfolio, without tracking cookies.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-v2.6",
+      "phase": "v2",
+      "title": "Blog / technical notes",
+      "requirements": [],
+      "story": "Writing about real problems (performance, native modules, AI workflow) shows depth beyond the resume.",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    }
+  ]
+}

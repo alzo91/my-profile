@@ -8,13 +8,13 @@ Site de portfólio pessoal para atrair vagas de **Senior Software Engineer / Sen
 
 1. Mobile sênior (React Native e Flutter), do código à loja.
 2. Fullstack de verdade (Node.js/NestJS, Next.js, AWS).
-3. IA aplicada à engenharia (Claude Code, Copilot, MCP, n8n + RAG).
+3. IA aplicada à engenharia (Claude Code, Copilot, MCP, n8n + LLMs locais).
 
 ## Stack sugerida
 
 - Next.js (App Router) + TypeScript + Tailwind CSS
 - Conteúdo em arquivos (`content/*.ts` ou MDX), sem backend
-- Deploy na Vercel; i18n PT-BR (padrão) e EN
+- Deploy no GitHub Pages (`alzo91.github.io`) (export estático); i18n PT-BR (padrão) e EN
 - Lighthouse 95+ em performance e acessibilidade; SEO com Open Graph
 
 ## Identidade visual
@@ -41,7 +41,7 @@ Site de portfólio pessoal para atrair vagas de **Senior Software Engineer / Sen
 - Nome: Alisson Lucas Zotarelli de Oliveira (Alisson Zotarelli)
 - Local: Campinas - SP
 - E-mail: alzo.zotarelli@gmail.com
-- LinkedIn: https://www.linkedin.com/in/alisson-zotarelli (confirmar URL ativa)
+- LinkedIn: https://www.linkedin.com/in/alisson-zotarelli
 - Inglês: intermediário (leitura, escrita e conversação)
 - Formação: Tecnologia em Análise e Desenvolvimento de Sistemas · FAC IV / Anhanguera Educacional · 2012
 
@@ -51,7 +51,7 @@ Sou engenheiro de software com mais de 8 anos construindo produtos mobile e full
 
 Já atuei em fintech, força de vendas, RH, logística e impacto social. Gosto de problemas difíceis: performance em listas grandes, apps offline-first, integração com código nativo e pagamentos. Cuido da qualidade com testes, CI/CD e análise de código, e participo das decisões de negócio, refinamentos e estimativas junto ao time.
 
-Uso IA como parte central da engenharia: GitHub Copilot, Claude Code, servidores MCP integrados a Jira, Figma e GitHub, e automações com n8n e RAG. Para mim, IA não substitui o engenheiro, ela multiplica o que um bom engenheiro entrega.
+Uso IA como parte central da engenharia: GitHub Copilot, Claude Code, servidores MCP integrados a Jira, Figma e GitHub, e automações com n8n e LLMs locais. Para mim, IA não substitui o engenheiro, ela multiplica o que um bom engenheiro entrega.
 
 ## Experiência
 
@@ -101,7 +101,7 @@ Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asteris
 - **Cloud e DevOps:** AWS (Lambda, RDS, S3, ECR, App Runner), Serverless Framework, Docker, GitLab CI/CD, Azure DevOps, App Center, EAS
 - **Qualidade:** Jest, Supertest (E2E), ESLint, SonarQube, Sentry
 - **Arquitetura:** DDD, arquitetura hexagonal, SOLID, Event Storming
-- **IA e automação:** Claude Code, GitHub Copilot (VS Code e CLI), Cursor, MCP (Jira, Figma, GitHub, Context7), n8n, RAG
+- **IA e automação:** Claude Code, GitHub Copilot (VS Code e CLI), Cursor, MCP (Jira, Figma, GitHub, Context7), n8n, Ollama (LLMs locais)
 
 ## Certificações (Full Cycle 2024, salvo indicação)
 
@@ -122,10 +122,15 @@ Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asteris
 - Textos curtos, orientados a resultado (ação + tecnologia + impacto).
 - Sem foto de terceiros e sem logos de empresas sem autorização (usar só o nome).
 
-## Pendências para perguntar ao Alisson
+## Pendências respondidas (2026-12-12)
 
-- Qual biblioteca resolveu a performance do carrinho (FlatList otimizada, FlashList, memoização, banco local)?
-- O que foi construído com n8n + RAG (caso de uso, LLM, banco vetorial)?
-- O Native Module do Rondaweb era para quê (GPS em background, QR, TTS)?
-- Projetos pessoais ou repositórios públicos no GitHub para linkar?
-- Domínio próprio (ex.: alissonzotarelli.dev)?
+- Spec do projeto: `docs/sdd/` (ler antes de implementar). Decisões e itens em aberto em `docs/sdd/README.md`.
+- Hospedagem: **GitHub Pages** (`alzo91.github.io`), sem domínio próprio por enquanto. Substitui a Vercel. Next.js App Router com `output: 'export'`.
+- Casas Bahia Pay: publicar **somente "200 mil+ cartões virtuais emitidos"**; sem valores em R$.
+- Carrinho Fieldy: FlatList otimizada, FlashList, memoização e banco local.
+- Native Modules: Fieldy, integração Android/Java com a maquininha PagSeguro (crédito e estorno executados no terminal). Rondaweb Patrol, módulo Android (2019) que inicia o app quando o aparelho liga ou reinicia.
+- n8n: fluxo lê pastas de XML → converte para JSON → Llama 3.2 via Ollama filtra os XMLs com dados de veículos → importa no PostgreSQL. Sem RAG: chamar de "pipeline com LLM (n8n + Ollama)".
+- GitHub: sem repositórios públicos por enquanto.
+- Tema: segue o sistema, escuro como padrão; toggle claro/escuro.
+- Currículo em PDF para download; o telefone pode ficar no PDF (as páginas do site não mostram telefone).
+- GitHub: usuário `alzo91`. LinkedIn confirmado. "8+ anos em mobile" mantido (React Native desde 2018).

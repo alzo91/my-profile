@@ -1,0 +1,48 @@
+# Portfolio · Spec Driven Development (SDD)
+
+This folder is the source of truth for building the portfolio. Code follows the spec, not the other way around: if something needs to change, update the spec first, then implement.
+
+| # | Document | Answers |
+|---|----------|---------|
+| 1 | [01-requirements.md](01-requirements.md) | **What** we build and how we know it's done (requirements + acceptance criteria) |
+| 2 | [02-design.md](02-design.md) | **How it looks and moves**: layout, wireframes, visual system, motion, themes |
+| 3 | [03-architecture.md](03-architecture.md) | **How it's built**: Next.js structure, i18n, theme, content model, deploy |
+| 4 | [04-content.md](04-content.md) | **What it says**: every section's content, project cards, PT-BR / EN rules |
+| 5 | [05-tasks.md](05-tasks.md) | **In what order**: implementation phases and tasks, each traced to requirements |
+
+## Task board
+
+Task status lives in [`tasks.json`](tasks.json) (versioned with the repo). Edit `status` (`pending` · `doing` · `done`), `updatedAt` and `finishedAt` directly; the local board tool was dropped.
+
+- Every task has `createdAt`, `updatedAt` and `finishedAt` (set when moved to done), and a required **story**: what the task solves.
+- `05-tasks.md` is the plan overview; `tasks.json` is the source of truth for status.
+
+## Workflow
+
+1. Pick the next task in `tasks.json` and set it to `doing`.
+2. Read its story and the requirements (`R-xx`) it references.
+3. Implement; check the acceptance criteria.
+4. Set it to `done`. If the implementation revealed a spec gap, fix the spec in the same PR.
+
+## Decision log
+
+| Date | Decision | Why |
+|------|----------|-----|
+| 2026-12-12 | Host on **GitHub Pages** at `alzo91.github.io` (no custom domain for now) | Free, simple, matches the original idea. Replaces Vercel from CLAUDE.md. |
+| 2026-12-12 | **Next.js App Router** with `output: 'export'` (static site) | Current standard; GitHub Pages only serves static files. |
+| 2026-12-12 | Casas Bahia Pay: publish **only "200 mil+ cartões virtuais emitidos"** | NDA caution; same level as the PDF resume headline. No money values. |
+| 2026-12-12 | Theme: **follow the system, dark fallback**, toggle in header | Dark is the brand; respect visitor preference. |
+| 2026-12-12 | Offer the **PDF resume for download as is (phone included)** | Alisson is fine with the phone in the PDF. The site pages themselves still show no phone. |
+| 2026-12-12 | **No GitHub project cards** for now | No public repos yet; section designed so it can be added later. |
+| 2026-12-12 | No company logos and no app icons; names only | Content rule in CLAUDE.md (no authorization). |
+
+| 2026-12-12 | GitHub user **alzo91** → repo `alzo91.github.io`, no `basePath` | User site repo is served at the root. |
+| 2026-12-12 | LinkedIn `https://www.linkedin.com/in/alisson-zotarelli` confirmed | |
+| 2026-12-12 | Say **"pipeline com LLM (n8n + Ollama)"**, not RAG | The flow has no retrieval step. |
+| 2026-12-12 | Keep **"8+ anos em mobile"** | Mobile (React Native) since 2018. |
+| 2026-12-12 | Repo creation and Pages setup (T-0.3) done **at the end** | Start coding now; CI workflow is written but first deploy waits for the repo. |
+| 2026-12-12 | Local task-board tool dropped | Status edited directly in `tasks.json`. |
+
+## Open items
+
+None blocking. Pending at launch: create the repo and enable Pages (T-0.3).
