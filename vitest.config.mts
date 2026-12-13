@@ -9,5 +9,7 @@ export default defineConfig({
     environment: "jsdom",
     include: ["src/**/*.test.{ts,tsx}"],
     setupFiles: ["./vitest.setup.ts"],
+    // Tests assert root paths; CI sets a Pages base path for the build only.
+    env: { NEXT_PUBLIC_BASE_PATH: "" },
   },
 });
