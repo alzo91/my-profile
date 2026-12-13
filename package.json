@@ -10,7 +10,8 @@
     "test": "vitest run",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "preview": "npx -y serve out -l 4173"
+    "preview": "npx -y serve out -l 4173",
+    "og": "next build && node scripts/og-images.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

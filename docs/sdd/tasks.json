@@ -411,10 +411,10 @@
         "NF-03"
       ],
       "story": "Links shared on LinkedIn and found on Google need a good title, description and preview image in the right language.",
-      "status": "doing",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T02:30:00.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T15:10:00.000Z",
+      "finishedAt": "2026-12-13T15:10:00.000Z"
     },
     {
       "id": "T-6.2",
