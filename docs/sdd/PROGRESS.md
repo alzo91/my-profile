@@ -3,7 +3,7 @@
 Where the build stands, what's left, and the questions still open. Read this first when picking the work back up.
 Task status lives in [`tasks.json`](tasks.json); decisions in the [README](README.md#decision-log).
 
-_Last session: 2026-12-12 → 2026-12-13._
+_Last session: 2026-12-13. Live at **https://alzo91.github.io/my-profile/** (deploys on every merge to `main`)._
 
 ## How to run
 
@@ -11,7 +11,9 @@ _Last session: 2026-12-12 → 2026-12-13._
 npm ci
 npm run dev                      # http://localhost:3000/pt-br/
 npm run build && npm run preview # static export in out/ → http://localhost:4173/pt-br/
-npm test                         # Vitest (41 tests)
+npm test                         # Vitest (44 tests)
+npm run e2e                      # Playwright + axe against out/ (build first)
+npm run og                       # regenerate public/og/*.png from the hero
 npm run lint && npm run typecheck
 ```
 
@@ -48,17 +50,22 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - 41 tests pass; lint, typecheck, Prettier clean; static build OK.
 - Headless Chromium at 1440 / 1280 / 1024 / 390 px, dark and light, PT and EN: no console errors, no horizontal scroll.
 
+### Launch session (2026-12-13, PRs #1–#3)
+- **Repo `alzo91/my-profile`**, Pages via GitHub Actions. Flow: branch + PR; CI (lint, typecheck, unit, build, e2e) must pass, then merge; `main` deploys.
+- **Base path** from the repo name in CI (`NEXT_PUBLIC_BASE_PATH`): `/my-profile` today; renaming the repo to `profile` makes it `/profile` with no code change. `src/utils/base-path.ts` (`withBase`, `localeHref`) for raw anchors, scripts and metadata; `next/link` adds it itself.
+- typecheck runs `next typegen` first (route types were missing on a clean checkout).
+- **OG images** (T-6.1 done): `scripts/og-images.mjs` screenshots the built hero → `public/og/og-<locale>.png`.
+- **Playwright + axe** (T-6.2 done): `e2e/smoke.spec.ts`, 35 tests, desktop + mobile; runs in CI. Fixed an axe finding: certification links' `aria-label` didn't contain their visible text (WCAG 2.5.3).
+
 ## Next steps (in order)
 
 1. **Answer the open questions below** (they change copy/spec).
 2. **SDD block in section 07 (AI in engineering)** — new task T-4.11. Proposal: add "Spec Driven Development" as the first or last block (spec = source of truth, AI agents implement in parallel, review against acceptance criteria; "este site foi feito assim", linking to `docs/sdd/` once the repo is public). Section goes from 4 to 5 blocks → new layout (e.g. 3 + 2). Optionally add "Spec Driven Development" to Skills › Arquitetura.
-3. **Open Graph images** (T-6.1): `public/og/og-pt-br.png` and `og-en.png` (1200×630, hero illustration + name/title). Metadata already points to them; **they don't exist yet**, so link previews have no image.
-4. **Reduced-motion audit** (T-5.3).
-5. **Playwright smoke + axe** (T-6.2): both locales, both themes, mobile menu, filters, expand, copy e-mail.
-6. **Lighthouse CI** in the workflow (T-6.3), with the budget decided in open question 1.
-7. **Responsive pass** at 360 / 390 / 768 / 1024 / 1280 / 1440 (T-6.4).
-8. **Content review** by Alisson, PT and EN (T-6.5).
-9. **Create repo `alzo91.github.io`**, enable Pages → Source "GitHub Actions", push, check the first deploy (T-0.3, closes T-1.3), then add the URL to LinkedIn.
+3. **Reduced-motion audit** (T-5.3): e2e already asserts no infinite animations with reduced motion; still check entrance fades/count-up by hand.
+4. **Lighthouse CI** in the workflow (T-6.3), with the budget decided in open question 1.
+5. **Responsive pass** at 360 / 390 / 768 / 1024 / 1280 / 1440 (T-6.4).
+6. **Content review** by Alisson, PT and EN (T-6.5).
+7. **Repo name:** confirm `my-profile` or rename to `profile` (Settings → rename; base path follows). Then add the URL to LinkedIn.
 
 ## Open questions for Alisson
 
@@ -74,6 +81,7 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 
 ## Known notes
 
+- `robots.txt` is served at `/my-profile/robots.txt`; crawlers only read it at the domain root, so it has no effect on a project site (the sitemap can be submitted in Search Console instead).
 - Résumé link always points to the PT-BR PDF (`profile.resumePath`), also on `/en/`.
 - Content model deviations from `03-architecture.md` §4 (accepted): stack chips are plain labels (not skill ids); project periods are years; `internal?: true` instead of `distribution`; certification titles stored in content (same in both locales).
 - `npm install` warns about blocked install scripts (npm 11); the build is unaffected.
