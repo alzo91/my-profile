@@ -356,6 +356,19 @@
       "finishedAt": "2026-12-13T02:30:00.000Z"
     },
     {
+      "id": "T-4.11",
+      "phase": "4",
+      "title": "Add a Spec Driven Development block to the AI in engineering section",
+      "requirements": [
+        "R-10"
+      ],
+      "story": "Shows how AI output stays under control: the spec is the source of truth, AI agents implement against it and the work is reviewed against acceptance criteria. This site is the proof (docs/sdd/). Waiting on: used at work or only here? first or last block?",
+      "status": "pending",
+      "createdAt": "2026-12-13T03:00:00.000Z",
+      "updatedAt": "2026-12-13T03:00:00.000Z",
+      "finishedAt": null
+    },
+    {
       "id": "T-5.1",
       "phase": "5",
       "title": "Section reveals and staggers",

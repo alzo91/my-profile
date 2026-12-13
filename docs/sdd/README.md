@@ -9,6 +9,7 @@ This folder is the source of truth for building the portfolio. Code follows the 
 | 3 | [03-architecture.md](03-architecture.md) | **How it's built**: Next.js structure, i18n, theme, content model, deploy |
 | 4 | [04-content.md](04-content.md) | **What it says**: every section's content, project cards, PT-BR / EN rules |
 | 5 | [05-tasks.md](05-tasks.md) | **In what order**: implementation phases and tasks, each traced to requirements |
+| — | [PROGRESS.md](PROGRESS.md) | **Where we are**: what's done, next steps, open questions (read first when resuming) |
 
 ## Task board
 
@@ -46,4 +47,4 @@ Task status lives in [`tasks.json`](tasks.json) (versioned with the repo). Edit 
 
 ## Open items
 
-None blocking. Pending at launch: create the repo and enable Pages (T-0.3).
+See [PROGRESS.md](PROGRESS.md#open-questions-for-alisson).

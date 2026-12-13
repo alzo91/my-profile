@@ -43,6 +43,7 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 - [ ] T-4.8 AI in engineering + AiPipeline SVG. → R-10
 - [ ] T-4.9 Certifications. → R-11
 - [ ] T-4.10 Contact with copy-e-mail. → R-12
+- [ ] T-4.11 Spec Driven Development block in AI in engineering (pending Alisson's answers). → R-10
 
 ## Phase 5 · Motion polish
 
