@@ -53,10 +53,10 @@
         "R-12"
       ],
       "story": "The site offers the resume for download, and the current PDF exposes the phone number. A public version without it keeps the download and protects privacy.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T01:30:00.000Z",
+      "finishedAt": "2026-12-13T01:30:00.000Z"
     },
     {
       "id": "T-0.3",
@@ -77,10 +77,10 @@
       "title": "Scaffold Next.js (App Router, TS strict, Tailwind, ESLint, Prettier) with the agreed folders",
       "requirements": [],
       "story": "There is no code base yet. A clean scaffold with the structure from 03-architecture gives every next task a known place to put its files.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T01:30:00.000Z",
+      "finishedAt": "2026-12-13T01:30:00.000Z"
     },
     {
       "id": "T-1.2",
@@ -90,10 +90,10 @@
         "NF-06"
       ],
       "story": "GitHub Pages only serves static files. Without this config the build would need a server and the _next folder would not be served.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T01:30:00.000Z",
+      "finishedAt": "2026-12-13T01:30:00.000Z"
     },
     {
       "id": "T-1.3",
@@ -103,9 +103,9 @@
         "NF-06"
       ],
       "story": "Manual deploys are slow and error-prone. Proving the pipeline with a hello page early means every merge to main is published automatically and safely.",
-      "status": "pending",
+      "status": "doing",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T01:30:00.000Z",
       "finishedAt": null
     },
     {
@@ -116,10 +116,10 @@
         "NF-01"
       ],
       "story": "Fonts from a CDN add requests and layout shift. Self-hosted fonts keep the brand typography without hurting performance.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T01:30:00.000Z",
+      "finishedAt": "2026-12-13T01:30:00.000Z"
     },
     {
       "id": "T-2.1",
@@ -129,9 +129,9 @@
         "R-03"
       ],
       "story": "Hardcoded colors make two themes hard to maintain and easy to break contrast. Tokens give one source for color, and checking them guarantees readable text in both themes.",
-      "status": "pending",
+      "status": "doing",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T01:30:00.000Z",
       "finishedAt": null
     },
     {
@@ -156,9 +156,9 @@
         "NF-04"
       ],
       "story": "Sections would repeat the same markup and styles. Shared, accessible primitives keep the page consistent and make sections fast to build.",
-      "status": "pending",
+      "status": "doing",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
+      "updatedAt": "2026-12-13T01:30:00.000Z",
       "finishedAt": null
     },
     {
@@ -167,10 +167,10 @@
       "title": "Dot-grid background and dashed connector styles",
       "requirements": [],
       "story": "The visual identity comes from the LinkedIn cover. Reusable grid and dashed-line styles carry that identity across hero, timeline and AI pipeline.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T01:30:00.000Z",
+      "finishedAt": "2026-12-13T01:30:00.000Z"
     },
     {
       "id": "T-3.1",
@@ -180,10 +180,10 @@
         "R-02"
       ],
       "story": "The site must serve PT-BR and EN without a server. Static locale routes plus a small redirect on / send each visitor to their language.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-13T01:30:00.000Z",
+      "finishedAt": "2026-12-13T01:30:00.000Z"
     },
     {
       "id": "T-3.2",

@@ -1,0 +1,40 @@
+/* Design tokens · docs/sdd/02-design.md §2. Components never use raw hex values. */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --bg-grid-dot: rgb(30 41 59 / 0.4);
+  --surface: #111a2e;
+  --surface-raised: #16213a;
+  --border: #1e293b;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --accent: #5eead4;
+  --accent-strong: #0f766e;
+  --on-accent: #0b1220;
+  --impact: #f59e0b;
+  --ai: #a78bfa;
+  --cloud: #60a5fa;
+  --focus-ring: #5eead4;
+  --shadow-card: none;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --bg-grid-dot: rgb(203 213 225 / 0.5);
+  --surface: #ffffff;
+  --surface-raised: #f1f5f9;
+  --border: #e2e8f0;
+  --text: #0b1220;
+  --text-muted: #475569;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --on-accent: #ffffff;
+  --impact: #b45309;
+  --ai: #7c3aed;
+  --cloud: #2563eb;
+  --focus-ring: #0f766e;
+  --shadow-card:
+    0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.06);
+}

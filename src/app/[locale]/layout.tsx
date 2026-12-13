@@ -1,0 +1,75 @@
+import type { Metadata, Viewport } from "next";
+import { notFound } from "next/navigation";
+import "../globals.css";
+import { Footer } from "@/components/layout/Footer";
+import { Header } from "@/components/layout/Header";
+import { SkipLink } from "@/components/layout/SkipLink";
+import { profile } from "@/content/profile";
+import { getDictionary } from "@/translations";
+import { fontVariables } from "@/theme/fonts";
+import { themeScript } from "@/theme/theme-script";
+import { isLocale, localePath, localeTags, locales } from "@/utils/i18n";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#0B1220" },
+    { media: "(prefers-color-scheme: light)", color: "#F8FAFC" },
+  ],
+};
+
+export async function generateMetadata({
+  params,
+}: LayoutProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  const { meta } = getDictionary(locale).common;
+  return {
+    metadataBase: new URL(profile.siteUrl),
+    title: meta.title,
+    description: meta.description,
+    alternates: {
+      canonical: localePath(locale),
+      languages: {
+        "pt-BR": localePath("pt-br"),
+        "en-US": localePath("en"),
+        "x-default": localePath("pt-br"),
+      },
+    },
+  };
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: LayoutProps<"/[locale]">) {
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  const dict = getDictionary(locale);
+
+  return (
+    <html
+      lang={localeTags[locale]}
+      data-theme="dark"
+      className={fontVariables}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className="min-h-dvh bg-dot-grid antialiased">
+        <SkipLink label={dict.common.skipLink} />
+        <Header locale={locale} dict={dict} />
+        <main id="main" tabIndex={-1} className="outline-none">
+          {children}
+        </main>
+        <Footer locale={locale} dict={dict} />
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@import "../theme/tokens.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
+  --color-impact: var(--impact);
+  --color-ai: var(--ai);
+  --color-cloud: var(--cloud);
+  --color-focus: var(--focus-ring);
+
+  --font-display:
+    var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+  --radius-chip: 999px;
+  --radius-button: 12px;
+  --radius-card: 16px;
+  --radius-phone: 28px;
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --container-content: 1200px;
+  --container-prose: 42rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    transition:
+      background-color 200ms,
+      color 200ms;
+  }
+  @media (min-width: 1024px) {
+    body {
+      font-size: 17px;
+    }
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.15;
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--accent) 30%, transparent);
+  }
+}
+
+/* Dot grid background (as in the LinkedIn cover). */
+@utility bg-dot-grid {
+  background-image: radial-gradient(var(--bg-grid-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Dashed connector, 1.5px, reused as dividers and timeline lines. */
+@utility dashed-x {
+  background-image: linear-gradient(
+    to right,
+    var(--border) 50%,
+    transparent 50%
+  );
+  background-size: 10px 1.5px;
+  background-repeat: repeat-x;
+  height: 1.5px;
+}
+@utility dashed-y {
+  background-image: linear-gradient(
+    to bottom,
+    var(--border) 50%,
+    transparent 50%
+  );
+  background-size: 1.5px 10px;
+  background-repeat: repeat-y;
+  width: 1.5px;
+}
+
+/* Eyebrow: mono, uppercase, tracked. */
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Reveal on scroll (see components/ui/Reveal). */
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 450ms var(--ease-out-quint),
+    transform 450ms var(--ease-out-quint);
+  transition-delay: calc(var(--reveal-index, 0) * 60ms);
+}
+.reveal[data-visible="true"] {
+  opacity: 1;
+  transform: none;
+}
+/* Without JS, content is always visible. */
+html:not([data-js]) .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -56,19 +56,25 @@ Uso IA como parte central da engenharia: GitHub Copilot, Claude Code, servidores
 ## Experiência
 
 ### Invillia · Senior Mobile Developer (React Native) · dez/2025 – dez/2026
+
 Alocado na **Casas Bahia Pay** (fintech do grupo Casas Bahia), squad de Cartão de Crédito. Responsável pela frente mobile do produto, com participação em reuniões de negócio, refinamentos e estimativas.
+
 - Produto Cartão com Limite Garantido (o cliente aporta um valor que vira limite e rende enquanto aplicado): 200 mil+ cartões virtuais emitidos, R$ 2,4 mi aportados em 31 mil+ transações, 13 mil+ compras aprovadas somando R$ 746 mil. **Confirmar se os números podem ser publicados (NDA).**
 - Entregas: contratação do cartão com limite garantido e do novo cartão de crédito, gerenciamento do cartão, acompanhamento do rendimento, solicitação do cartão físico, pagamento via QR Code PIX, melhorias em faturas, testes unitários.
 - IA: GitHub Copilot (VS Code e CLI), servidores MCP (Jira/Atlassian, Figma, GitHub, Context7), skills reutilizáveis para manter o time agnóstico de LLM.
 - Stack: React Native (CLI), Git, GitHub, Azure DevOps, PIX.
 
 ### Pasquali Solution · React Native Developer (freelance, remoto) · ago–nov/2025
+
 Cliente nos EUA (Flórida). Plataforma de impacto social que conecta ONGs a pessoas atendidas (baixa escolaridade, situação de rua, reintegração social).
+
 - App em React Native + Expo para dois perfis (organizações e usuários) e dashboard web com Expo Web na mesma base de código.
 - Build e distribuição com Expo EAS. Zustand, Context API, Axios, TypeScript.
 
 ### Fieldy · Fullstack Engineer, foco em mobile · fev/2022 – dez/2025 (maior projeto)
+
 Plataforma de força de vendas e gestão de equipes de campo para empresas de grande porte: PDV, metas, carteira de clientes, agenda, registro de jornada (timeclock), despesas (reembolso e adiantamento) e envio do pedido de venda (PDF) direto ao CRM do cliente.
+
 - Arquitetura do app React Native: Redux, Redux-Saga, Context API, styled-components, Apollo Client (GraphQL), Axios, geolocalização.
 - Carrinho de alta performance: renderização e filtragem por metadados de 10.000+ itens.
 - Integração com maquininha PagSeguro via Native Modules (Android/Java): crédito e estorno.
@@ -78,7 +84,9 @@ Plataforma de força de vendas e gestão de equipes de campo para empresas de gr
 - Links: [Google Play](https://play.google.com/store/apps/details?id=com.fieldy&hl=pt_BR) · [App Store](https://apps.apple.com/br/app/fieldy-2-0/id1619165297) · [Dashboard](https://portal.fieldy.com.br/)
 
 ### Ineltec Tecnologias · Mobile Engineer · jul/2017 – jan/2022
+
 Ciclo completo de 3 apps (React Native e Flutter), da arquitetura à publicação, além de web e APIs.
+
 - **Rondaweb Patrol** (React Native, Native Modules, Socket.IO): rondas em condomínios e patrimônios; pontos validados por GPS ou QR Code (locais sem sinal); supervisores cadastram locais e vigilantes; agenda que avisa por notificação e por voz (text-to-speech). [Google Play](https://play.google.com/store/apps/details?id=com.ipatrol&hl=pt_BR) · [App Store](https://apps.apple.com/br/app/rondaweb-patrol/id1509522501)
 - **Pontualle Mobile** (React Native): registro de ponto por matrícula com comprovante por e-mail, envio de atestados ao RH, área admin com dados analíticos. [Google Play](https://play.google.com/store/apps/details?id=com.pontuallemobile&hl=pt_BR) · [App Store](https://apps.apple.com/br/app/pontualle/id1458142705)
 - **ControlKM** (Flutter, Node.js, PM2): gestão de frota, quilometragem, geolocalização da equipe externa, tarefas e visitas. Uso interno (APK).
@@ -86,11 +94,14 @@ Ciclo completo de 3 apps (React Native e Flutter), da arquitetura à publicaçã
 - Arquitetura offline-first com sincronização automática; 2 APIs REST em Node.js com PM2 on-premise; plataforma interna em React; APIs Java; legado PHP; migração de servidores CentOS; PostgreSQL com backups via cron.
 
 ### Rhemasystem · Analista e Desenvolvedor de Sistemas ERP · abr/2013 – jun/2017
+
 ERP usado por multinacionais e empresas de grande porte.
+
 - Automação de controle de qualidade com VB.NET e SQL Server 2012: relatório crítico de **22 dias para 5 minutos**.
 - Migração VB6 → VB.NET; controle de entrada e saída de caminhões com validação de XML de NF-e junto à SEFAZ; módulo de Compras; regras contábeis parametrizáveis; InterSystems Caché (IRIS) e SQL Server.
 
 ### Ineltec Tecnologias · Suporte de TI e Eletrônica · fev/2009 – mar/2013
+
 Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asterisk). Antes: técnico em eletrônica (reparo de PCB e controle de qualidade).
 
 ## Competências
