@@ -1,9 +1,10 @@
 import Link from "next/link";
+import { localeHref } from "@/utils/i18n";
 /**
  * "/" → /pt-br/ when the browser prefers Portuguese, else /en/ (R-02 AC1).
  * Static export has no middleware, so this is an inline script plus a no-JS link list.
  */
-const redirectScript = `(function(){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';location.replace(/^pt\\b/i.test(l)?'/pt-br/':'/en/');})();`;
+const redirectScript = `(function(){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';location.replace(/^pt\\b/i.test(l)?${JSON.stringify(localeHref("pt-br"))}:${JSON.stringify(localeHref("en"))});})();`;
 
 export default function RootPage() {
   return (

@@ -1,9 +1,12 @@
 import type { NextConfig } from "next";
 
-// Static export for GitHub Pages (alzo91.github.io, served at the root → no basePath).
-// See docs/sdd/03-architecture.md §2.
+// Static export for GitHub Pages. Served under the repo name (e.g. alzo91.github.io/my-profile/),
+// so CI sets NEXT_PUBLIC_BASE_PATH from it; empty locally. See src/utils/base-path.ts.
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/+$/, "");
+
 const nextConfig: NextConfig = {
   output: "export",
+  ...(basePath ? { basePath } : {}),
   trailingSlash: true,
   images: { unoptimized: true },
   experimental: { globalNotFound: true },

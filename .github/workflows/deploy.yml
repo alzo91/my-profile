@@ -21,6 +21,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # Pages serves <user>.github.io at the root and any other repo under /<repo-name>.
+      - name: Base path from repo name
+        run: |
+          repo="${{ github.event.repository.name }}"
+          if [[ "$repo" == *.github.io ]]; then base=""; else base="/$repo"; fi
+          echo "NEXT_PUBLIC_BASE_PATH=$base" >> "$GITHUB_ENV"
+          echo "Base path: '${base}'"
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:

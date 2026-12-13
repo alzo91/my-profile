@@ -5,7 +5,7 @@ import { sectionIds } from "@/content/profile";
 import type { Dictionary } from "@/translations";
 import { cn } from "@/utils/cn";
 import {
-  localePath,
+  localeHref,
   localeTags,
   locales,
   otherLocale,
@@ -15,7 +15,7 @@ import {
 /** "/en/" + "#projects" → "/en/#projects"; empty or bare "#" hashes are dropped. */
 export function buildLocaleHref(target: Locale, hash: string): string {
   const id = hash.replace(/^#/, "").trim();
-  return id ? `${localePath(target)}#${id}` : localePath(target);
+  return id ? `${localeHref(target)}#${id}` : localeHref(target);
 }
 
 /**
@@ -73,7 +73,7 @@ export function LocaleSwitch({
             </span>
           ) : (
             <a
-              href={localePath(target)}
+              href={localeHref(target)}
               hrefLang={localeTags[target]}
               onClick={syncHref}
               onFocus={syncHref}
