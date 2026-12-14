@@ -61,15 +61,15 @@
     {
       "id": "T-0.3",
       "phase": "0",
-      "title": "Create the GitHub repository and enable Pages with GitHub Actions",
+      "title": "Create the GitHub repository (alzo91/my-profile) and enable Pages with GitHub Actions",
       "requirements": [
         "NF-06"
       ],
       "story": "There is no place to publish the site yet. The repository with Pages turned on is where every later deploy lands.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-14T12:00:00.000Z",
+      "finishedAt": "2026-12-13T14:53:12.000Z"
     },
     {
       "id": "T-1.1",
@@ -103,10 +103,10 @@
         "NF-06"
       ],
       "story": "Manual deploys are slow and error-prone. Proving the pipeline with a hello page early means every merge to main is published automatically and safely.",
-      "status": "doing",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T01:30:00.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-14T12:00:00.000Z",
+      "finishedAt": "2026-12-13T14:53:12.000Z"
     },
     {
       "id": "T-1.4",

@@ -3,7 +3,7 @@
 Where the build stands, what's left, and the questions still open. Read this first when picking the work back up. How deploys work: [`docs/DEPLOY.md`](../DEPLOY.md).
 Task status lives in [`tasks.json`](tasks.json); decisions in the [README](README.md#decision-log).
 
-_Last session: 2026-12-13. Live at **https://alzo91.github.io/my-profile/** (deploys on every merge to `main`)._
+_Last session: 2026-12-14. Live at **https://alzo91.github.io/my-profile/** (deploys on every merge to `main`)._
 
 ## How to run
 
@@ -56,6 +56,11 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - typecheck runs `next typegen` first (route types were missing on a clean checkout).
 - **OG images** (T-6.1 done): `scripts/og-images.mjs` screenshots the built hero → `public/og/og-<locale>.png`.
 - **Playwright + axe** (T-6.2 done): `e2e/smoke.spec.ts`, 35 tests, desktop + mobile; runs in CI. Fixed an axe finding: certification links' `aria-label` didn't contain their visible text (WCAG 2.5.3).
+
+### Housekeeping (2026-12-14)
+- **Security check:** no `.env` files in the repo or its history; no secrets in tracked files. The only env var is `NEXT_PUBLIC_BASE_PATH` (public, set by CI). Public on purpose: e-mail on the Contact section, phone inside the résumé PDF.
+- `tasks.json`: T-0.3 (repo + Pages) and T-1.3 (CI + deploy) moved to **done**. `05-tasks.md` checkboxes now mirror `tasks.json`.
+- Spec synced with reality: `03-architecture.md` §2 (base path `/my-profile`, env vars) and §8 (Lighthouse not in CI yet); decision log updated.
 
 ## Next steps (in order)
 

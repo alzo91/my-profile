@@ -44,6 +44,10 @@ Task status lives in [`tasks.json`](tasks.json) (versioned with the repo). Edit 
 | 2026-12-12 | Repo creation and Pages setup (T-0.3) done **at the end** | Start coding now; CI workflow is written but first deploy waits for the repo. |
 | 2026-12-13 | Numbers: drop Casas Bahia Pay; add **5+ apps nas lojas** and **2+ integrações com Native Modules** (5 stats) | Alisson's request; app names stay internal. |
 | 2026-12-12 | Local task-board tool dropped | Status edited directly in `tasks.json`. |
+| 2026-12-13 | Repo is **`alzo91/my-profile`** (not `alzo91.github.io`); base path `/my-profile`, derived from the repo name in CI | Supersedes the 2026-12-12 "no `basePath`" row. Renaming to `profile` gives `/profile` with no code change. |
+| 2026-12-13 | Flow: branch + PR; merge when CI (lint, typecheck, unit, build, e2e) is green; `main` deploys | `main` is production. |
+| 2026-12-14 | No `.env` / no secrets; `NEXT_PUBLIC_BASE_PATH` is the only env var | Static site with no backend. Security check before publishing. |
+| 2026-12-14 | `05-tasks.md` checkboxes mirror `tasks.json` | Avoids the two files contradicting each other. |
 
 ## Open items
 
