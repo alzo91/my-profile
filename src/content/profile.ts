@@ -6,7 +6,7 @@ export const profile = {
   name: "Alisson Zotarelli",
   fullName: "Alisson Lucas Zotarelli de Oliveira",
   email: "alzo.zotarelli@gmail.com",
-  linkedin: "https://www.linkedin.com/in/alisson-zotarelli",
+  linkedin: "https://www.linkedin.com/in/alisson-zotarelli-72188456",
   githubUser: "alzo91",
   /** Absolute URL of the site root, base path included, no trailing slash. */
   siteUrl: `https://alzo91.github.io${basePath}`,

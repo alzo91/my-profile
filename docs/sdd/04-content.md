@@ -19,7 +19,7 @@ Use the "Sobre (texto base)" from CLAUDE.md, three paragraphs. One edit: in the 
 
 Section title: **Do app ao servidor, com IA no fluxo.** / **From app to server, with AI in the loop.**
 
-Facts card: Campinas - SP · Inglês intermediário · ADS (FAC IV / Anhanguera), 2012 · Domínios: fintech, força de vendas, RH, logística, segurança patrimonial, impacto social.
+Facts card: Campinas - SP · Inglês avançado (C1) · ADS (FAC IV / Anhanguera), 2012 · Domínios: fintech, força de vendas, RH, logística, segurança patrimonial, impacto social.
 
 ## Numbers
 

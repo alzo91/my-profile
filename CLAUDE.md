@@ -41,8 +41,8 @@ Site de portfólio pessoal para atrair vagas de **Senior Software Engineer / Sen
 - Nome: Alisson Lucas Zotarelli de Oliveira (Alisson Zotarelli)
 - Local: Campinas - SP
 - E-mail: alzo.zotarelli@gmail.com
-- LinkedIn: https://www.linkedin.com/in/alisson-zotarelli
-- Inglês: intermediário (leitura, escrita e conversação)
+- LinkedIn: https://www.linkedin.com/in/alisson-zotarelli-72188456
+- Inglês: avançado (C1)
 - Formação: Tecnologia em Análise e Desenvolvimento de Sistemas · FAC IV / Anhanguera Educacional · 2012
 
 ## Sobre (texto base)
