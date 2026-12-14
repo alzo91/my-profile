@@ -54,6 +54,7 @@ Task status lives in [`tasks.json`](tasks.json) (versioned with the repo). Edit 
 | 2026-12-14 | **ControlKM** is on Google Play (not internal); no project uses the "Uso interno" tag now | Store link provided by Alisson. |
 | 2026-12-14 | Casas Bahia Pay wording: **"+200 mil usuários com cartão virtual emitido pelo app"** | Supersedes "200 mil+ cartões virtuais emitidos". |
 | 2026-12-14 | **Connectacidade** and the **Untapped Solution** app get project cards (T-4.12, T-4.13) | Supersedes "app names stay internal". |
+| 2026-12-14 | Repo renamed **`my-profile` → `profile`**; site at `https://alzo91.github.io/profile/` | Shorter URL for LinkedIn. Base path followed with no code change; old `/my-profile/` links break (Pages does not redirect). |
 | 2026-12-14 | Repo is public: confidential notes go in **`CLAUDE.local.md`** (git-ignored), never in tracked files | Casas Bahia Pay money values were found in `CLAUDE.md` and in the résumé PDF (T-6.7). |
 
 ## Open items

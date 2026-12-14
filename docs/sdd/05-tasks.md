@@ -8,7 +8,7 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 
 - [x] T-0.1 Answer open items in `README.md` (GitHub username, LinkedIn URL, RAG wording, 8+ vs 9+).
 - [x] T-0.2 Copy the resume PDF to `public/resume/` (phone allowed in the PDF). → R-12
-- [x] T-0.3 (at launch) Create the GitHub repository (`alzo91/my-profile`, served at `/my-profile`) and enable Pages with "GitHub Actions" as source. → NF-06
+- [x] T-0.3 (at launch) Create the GitHub repository (`alzo91/profile`, served at `/profile`) and enable Pages with "GitHub Actions" as source. → NF-06
 
 ## Phase 1 · Foundation
 
@@ -60,7 +60,7 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 - [ ] T-6.3 Lighthouse CI budgets in the workflow. → NF-01, NF-02, NF-03
 - [ ] T-6.4 Responsive pass at 360 / 390 / 768 / 1024 / 1280 / 1440. → NF-05
 - [ ] T-6.5 Content review by Alisson (PT and EN), then launch and add the URL to LinkedIn.
-- [ ] T-6.6 Rename the repository to `profile` (site at `/profile`). → NF-06
+- [x] T-6.6 Rename the repository to `profile` (site at `/profile`). → NF-06
 - [ ] T-6.7 Remove confidential data from the public repo and the résumé PDF. → NF-08
 
 ## v2 candidates (not planned)

@@ -3,7 +3,7 @@
 Where the build stands, what's left, and the questions still open. Read this first when picking the work back up. How deploys work: [`docs/DEPLOY.md`](../DEPLOY.md).
 Task status lives in [`tasks.json`](tasks.json); decisions in the [README](README.md#decision-log).
 
-_Last session: 2026-12-14. Live at **https://alzo91.github.io/my-profile/** (deploys on every merge to `main`)._
+_Last session: 2026-12-14. Live at **https://alzo91.github.io/profile/** (deploys on every merge to `main`)._
 
 ## How to run
 
@@ -69,12 +69,13 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - **ControlKM** now links to Google Play; the "Uso interno" tag is unused.
 - Casas Bahia Pay wording → "+200 mil usuários com cartão virtual emitido pelo app" (card highlight, impact and Experience).
 - Connectacidade and Untapped Solution become cards (T-4.12, T-4.13, waiting on data).
+- **Repo renamed** to `alzo91/profile` (T-6.6): site at https://alzo91.github.io/profile/; the old `/my-profile/` URL is gone.
 - **Privacy finding:** the repo is public, and `CLAUDE.md` had Casas Bahia Pay money values. They moved to the git-ignored `CLAUDE.local.md`. The **résumé PDF served by the site** (`public/resume/`) and `assets/` still say "R$ 2,4 milhões aportados" (T-6.7).
 
 ## Next steps (in order)
 
 1. **T-6.7 privacy:** new résumé PDF without R$ values (Alisson); remove or replace `assets/…Experiencias e Projetos.pdf`; decide whether to rewrite git history.
-2. **T-6.6:** rename the repo to `profile` → site at `/profile`. Then add the URL to LinkedIn.
+2. **Add the URL to LinkedIn:** https://alzo91.github.io/profile/ (T-6.6 rename done).
 3. **T-4.12 / T-4.13:** Connectacidade and Untapped Solution cards (data from Alisson).
 4. **Reduced-motion audit** (T-5.3): e2e already asserts no infinite animations with reduced motion; still check entrance fades/count-up by hand.
 5. **Lighthouse CI** in the workflow (T-6.3): assert ≥ 95 perf/a11y/best-practices, 100 SEO.
@@ -91,7 +92,7 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 
 ## Known notes
 
-- `robots.txt` is served at `/my-profile/robots.txt`; crawlers only read it at the domain root, so it has no effect on a project site (the sitemap can be submitted in Search Console instead).
+- `robots.txt` is served at `/profile/robots.txt`; crawlers only read it at the domain root, so it has no effect on a project site (the sitemap can be submitted in Search Console instead).
 - Résumé link always points to the PT-BR PDF (`profile.resumePath`), also on `/en/`.
 - Content model deviations from `03-architecture.md` §4 (accepted): stack chips are plain labels (not skill ids); project periods are years; `internal?: true` instead of `distribution`; certification titles stored in content (same in both locales).
 - `npm install` warns about blocked install scripts (npm 11); the build is unaffected.
