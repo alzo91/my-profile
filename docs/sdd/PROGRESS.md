@@ -71,6 +71,7 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - Connectacidade and Untapped Solution become cards (T-4.12, T-4.13, waiting on data).
 - **Repo renamed** to `alzo91/profile` (T-6.6): site at https://alzo91.github.io/profile/; the old `/my-profile/` URL is gone.
 - **Résumé per locale:** new PT-BR and EN PDFs from Alisson (checked: no R$ values); the download button follows the page language; e2e checks both. Old PDF removed from the site.
+- English level → **advanced (C1)**; LinkedIn → `https://www.linkedin.com/in/alisson-zotarelli-72188456` (site, JSON-LD, docs). Old local PDF deleted.
 - **Privacy finding:** the repo is public, and `CLAUDE.md` had Casas Bahia Pay money values. They moved to the git-ignored `CLAUDE.local.md`. The **résumé PDF served by the site** (`public/resume/`) and `assets/` still say "R$ 2,4 milhões aportados" (T-6.7).
 
 ## Next steps (in order)
@@ -89,7 +90,7 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 2. **Experience** shows the business domain per job instead of onsite/remote. OK?
 3. **ShareThis** (personal study app, Google Play only): project card too?
 4. **Connectacidade / Untapped Solution:** description, period, stack, store links, your role.
-5. **Site vs new résumé:** the résumé says English **advanced (C1)**, the site says intermediate; résumé LinkedIn is `alisson-zotarelli-72188456`, the site uses `alisson-zotarelli`; résumé headline is "Senior Full Stack Developer" with **13+ years** in software. Align the site?
+5. **Headline:** the résumé says "Senior Full Stack Developer" with 13+ years in software; the site says "Senior Software Engineer · Mobile · Fullstack · IA", 8+ years in mobile. Align?
 6. **Git history:** rewrite it to drop the old NDA figures (force-push to `main`)?
 
 ## Known notes

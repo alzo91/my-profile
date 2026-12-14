@@ -108,7 +108,7 @@ Desktop 1280 px wireframes; mobile notes below each.
 │                                                                          │
 │  [ 3 short paragraphs, 68ch ]                 ┌────────────────────────┐ │
 │                                               │ 📍 Campinas - SP       │ │
-│                                               │ 🌐 Inglês intermediário│ │
+│                                               │ 🌐 Inglês avançado (C1)│ │
 │                                               │ 🎓 ADS · 2012          │ │
 │                                               │ Domínios: fintech,     │ │
 │                                               │ força de vendas, RH,   │ │

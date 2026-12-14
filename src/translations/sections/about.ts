@@ -10,7 +10,7 @@ export const pt = {
   facts: {
     label: "Resumo",
     location: "Campinas - SP",
-    english: "Inglês intermediário",
+    english: "Inglês avançado (C1)",
     education: "ADS (FAC IV / Anhanguera), 2012",
     domainsLabel: "Domínios",
     domains:
@@ -29,7 +29,7 @@ export const en: typeof pt = {
   facts: {
     label: "Summary",
     location: "Campinas - SP, Brazil",
-    english: "Intermediate English",
+    english: "Advanced English (C1)",
     education: "Systems Analysis and Development (FAC IV / Anhanguera), 2012",
     domainsLabel: "Domains",
     domains:
