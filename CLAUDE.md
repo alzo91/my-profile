@@ -59,9 +59,9 @@ Uso IA como parte central da engenharia: GitHub Copilot, Claude Code, servidores
 
 Alocado na **Casas Bahia Pay** (fintech do grupo Casas Bahia), squad de Cartão de Crédito. Responsável pela frente mobile do produto, com participação em reuniões de negócio, refinamentos e estimativas.
 
-- Produto Cartão com Limite Garantido (o cliente aporta um valor que vira limite e rende enquanto aplicado): 200 mil+ cartões virtuais emitidos, R$ 2,4 mi aportados em 31 mil+ transações, 13 mil+ compras aprovadas somando R$ 746 mil. **Confirmar se os números podem ser publicados (NDA).**
+- Produto Cartão com Limite Garantido (o cliente aporta um valor que vira limite e rende enquanto aplicado): +200 mil usuários com cartão virtual emitido pelo app. Outros números do produto ficam fora do repositório (NDA; ver `CLAUDE.local.md`).
 - Entregas: contratação do cartão com limite garantido e do novo cartão de crédito, gerenciamento do cartão, acompanhamento do rendimento, solicitação do cartão físico, pagamento via QR Code PIX, melhorias em faturas, testes unitários.
-- IA: GitHub Copilot (VS Code e CLI), servidores MCP (Jira/Atlassian, Figma, GitHub, Context7), skills reutilizáveis para manter o time agnóstico de LLM.
+- IA: GitHub Copilot (VS Code e CLI), servidores MCP (Jira/Atlassian, Figma, GitHub, Context7), skills reutilizáveis para manter o time agnóstico de LLM. Spec Driven Development há cerca de 1 ano (Casas Bahia Pay e projetos pessoais: ShareThis, este portfólio).
 - Stack: React Native (CLI), Git, GitHub, Azure DevOps, PIX.
 
 ### Pasquali Solution · React Native Developer (freelance, remoto) · ago–nov/2025
@@ -89,7 +89,7 @@ Ciclo completo de 3 apps (React Native e Flutter), da arquitetura à publicaçã
 
 - **Rondaweb Patrol** (React Native, Native Modules, Socket.IO): rondas em condomínios e patrimônios; pontos validados por GPS ou QR Code (locais sem sinal); supervisores cadastram locais e vigilantes; agenda que avisa por notificação e por voz (text-to-speech). [Google Play](https://play.google.com/store/apps/details?id=com.ipatrol&hl=pt_BR) · [App Store](https://apps.apple.com/br/app/rondaweb-patrol/id1509522501)
 - **Pontualle Mobile** (React Native): registro de ponto por matrícula com comprovante por e-mail, envio de atestados ao RH, área admin com dados analíticos. [Google Play](https://play.google.com/store/apps/details?id=com.pontuallemobile&hl=pt_BR) · [App Store](https://apps.apple.com/br/app/pontualle/id1458142705)
-- **ControlKM** (Flutter, Node.js, PM2): gestão de frota, quilometragem, geolocalização da equipe externa, tarefas e visitas. Uso interno (APK).
+- **ControlKM** (Flutter, Node.js, PM2): gestão de frota, quilometragem, geolocalização da equipe externa, tarefas e visitas. [Google Play](https://play.google.com/store/apps/details?id=com.ineltec.appkms&hl=pt_BR) (não está na App Store).
 - **Monitor Rondaweb** (JavaScript puro, WebSocket/Socket.IO): monitoramento em tempo real de eventos de equipamentos GPRS e do app, com registro de atendimento e relatórios.
 - Arquitetura offline-first com sincronização automática; 2 APIs REST em Node.js com PM2 on-premise; plataforma interna em React; APIs Java; legado PHP; migração de servidores CentOS; PostgreSQL com backups via cron.
 
@@ -137,17 +137,26 @@ Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asteris
 
 - Spec do projeto: `docs/sdd/` (ler antes de implementar). Decisões e itens em aberto em `docs/sdd/README.md`.
 - Hospedagem: **GitHub Pages** (`alzo91.github.io`), sem domínio próprio por enquanto. Substitui a Vercel. Next.js App Router com `output: 'export'`.
-- Casas Bahia Pay: publicar **somente "200 mil+ cartões virtuais emitidos"**; sem valores em R$.
+- Casas Bahia Pay: publicar **somente "+200 mil usuários com cartão virtual emitido pelo app"** (texto ajustado em 2026-12-14); sem valores em R$.
 - Carrinho Fieldy: FlatList otimizada, FlashList, memoização e banco local.
 - Native Modules: Fieldy, integração Android/Java com a maquininha PagSeguro (crédito e estorno executados no terminal). Rondaweb Patrol, módulo Android (2019) que inicia o app quando o aparelho liga ou reinicia.
 - n8n: fluxo lê pastas de XML → converte para JSON → Llama 3.2 via Ollama filtra os XMLs com dados de veículos → importa no PostgreSQL. Sem RAG: chamar de "pipeline com LLM (n8n + Ollama)".
-- GitHub: sem repositórios públicos por enquanto.
+- GitHub: o repositório deste portfólio é **público** (exigência do GitHub Pages no plano gratuito). Nada confidencial entra no repo: use `CLAUDE.local.md` (ignorado pelo git).
 - Tema: segue o sistema, escuro como padrão; toggle claro/escuro.
 - Currículo em PDF para download; o telefone pode ficar no PDF (as páginas do site não mostram telefone).
 - GitHub: usuário `alzo91`. LinkedIn confirmado. "8+ anos em mobile" mantido (React Native desde 2018).
 
 ## Números: informação interna (2026-12-13)
 
-- "5+ apps publicados nas lojas": Pontualle Mobile, Rondaweb Patrol, ControlKM, Fieldy, Connectacidade (freela), app da Untapped Solution, Casas Bahia Pay e outros. **Não listar os nomes no site**; só o número.
+- "5+ apps publicados nas lojas": Pontualle Mobile, Rondaweb Patrol, ControlKM, Fieldy, Connectacidade (freela), app da Untapped Solution, Casas Bahia Pay e outros. A seção Números mostra só o número.
 - "2+ integrações com Native Modules": maquininha PagSeguro (Fieldy) e início automático no boot (Rondaweb Patrol).
 - Casas Bahia Pay saiu da seção Números (continua no card de projeto e na experiência).
+
+## Respostas (2026-12-14)
+
+- Orçamento de JS: sem limite próprio; Lighthouse ≥ 95 é o critério (o Alisson testou e a nota está boa).
+- Spec Driven Development: há cerca de 1 ano, na Invillia/Casas Bahia Pay e em projetos pessoais (ShareThis, my-profile). Bloco em "IA na engenharia" e em Competências › Arquitetura.
+- ShareThis: app pessoal para estudar React Native (atualizações, testar bibliotecas). [Google Play](https://play.google.com/store/apps/details?id=com.sharethis&hl=pt_BR); não está na App Store.
+- Mobile: estudos desde meados de 2017, primeiro app profissional publicado em 2018. Manter "8+ anos em mobile".
+- Connectacidade e o app da Untapped Solution viram cards de projeto (dados pendentes).
+- Repositório renomeado para `profile` (site em `/profile`).

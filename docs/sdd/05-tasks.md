@@ -43,7 +43,9 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 - [x] T-4.8 AI in engineering + AiPipeline SVG. → R-10
 - [x] T-4.9 Certifications. → R-11
 - [x] T-4.10 Contact with copy-e-mail. → R-12
-- [ ] T-4.11 Spec Driven Development block in AI in engineering (pending Alisson's answers). → R-10
+- [x] T-4.11 Spec Driven Development block in AI in engineering (first of 5 blocks). → R-10
+- [ ] T-4.12 Project card: Connectacidade (freelance). → R-07
+- [ ] T-4.13 Project card: Untapped Solution app. → R-07
 
 ## Phase 5 · Motion polish
 
@@ -58,6 +60,8 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 - [ ] T-6.3 Lighthouse CI budgets in the workflow. → NF-01, NF-02, NF-03
 - [ ] T-6.4 Responsive pass at 360 / 390 / 768 / 1024 / 1280 / 1440. → NF-05
 - [ ] T-6.5 Content review by Alisson (PT and EN), then launch and add the URL to LinkedIn.
+- [ ] T-6.6 Rename the repository to `profile` (site at `/profile`). → NF-06
+- [ ] T-6.7 Remove confidential data from the public repo and the résumé PDF. → NF-08
 
 ## v2 candidates (not planned)
 

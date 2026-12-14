@@ -99,7 +99,11 @@ export const skills: Skill[] = [
   ),
   ...group("architecture")("DDD"),
   { group: "architecture", labelKey: "hexagonal" },
-  ...group("architecture")("SOLID", "Event Storming"),
+  ...group("architecture")(
+    "SOLID",
+    "Event Storming",
+    "Spec Driven Development",
+  ),
 ];
 
 export function skillsByGroup(g: SkillGroup): Skill[] {

@@ -4,6 +4,10 @@ export const pt = {
   title: "IA não substitui o engenheiro. Ela multiplica.",
   blocks: [
     {
+      title: "Spec Driven Development",
+      body: "Há 1 ano a spec é a fonte da verdade: requisitos com critérios de aceite, design e tarefas vêm antes do código; a IA implementa a partir da spec e a revisão confere contra ela. Uso na Casas Bahia Pay (Invillia) e em projetos pessoais, incluindo este site.",
+    },
+    {
       title: "Assistentes no dia a dia",
       body: "GitHub Copilot (VS Code e CLI), Claude Code e Cursor para implementar, revisar e testar mais rápido.",
     },
@@ -34,6 +38,10 @@ export const en: typeof pt = {
   eyebrow: "AI IN ENGINEERING",
   title: "AI doesn't replace the engineer. It multiplies.",
   blocks: [
+    {
+      title: "Spec Driven Development",
+      body: "For a year now the spec has been the source of truth: requirements with acceptance criteria, design and tasks come before code; AI implements from the spec and review checks against it. I use it at Casas Bahia Pay (Invillia) and in personal projects, including this site.",
+    },
     {
       title: "Everyday assistants",
       body: "GitHub Copilot (VS Code and CLI), Claude Code and Cursor to implement, review and test faster.",

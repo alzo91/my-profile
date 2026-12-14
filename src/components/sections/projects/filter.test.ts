@@ -74,9 +74,10 @@ describe("project content (R-07 AC1, AC2, AC4, AC6)", () => {
     },
   );
 
-  it("ControlKM is internal; Fieldy links to both stores and the web", () => {
+  it("ControlKM links to Google Play only; Fieldy links to both stores and the web", () => {
     const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
-    expect(byId.controlKm.internal).toBe(true);
+    expect(byId.controlKm.internal).toBeUndefined();
+    expect(Object.keys(byId.controlKm.links)).toEqual(["googlePlay"]);
     expect(Object.keys(byId.fieldy.links).sort()).toEqual([
       "appStore",
       "googlePlay",

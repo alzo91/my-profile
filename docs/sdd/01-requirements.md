@@ -69,7 +69,7 @@ Each requirement has acceptance criteria (AC). A task is done when its ACs pass.
 - AC3: Each card expands in place to show **Context → Challenge → Solution → Impact**; only one card expanded at a time; expansion is keyboard accessible (`button` with `aria-expanded`).
 - AC4: Featured layout: Casas Bahia Pay and Fieldy are large cards; others are in a grid.
 - AC5: Filter chips: All · Mobile · Web · Backend · Native modules. Filtering animates lightly and announces the result count to screen readers.
-- AC6: Internal or unpublished apps show a neutral tag ("Uso interno" / "Internal use") instead of store links.
+- AC6: Internal or unpublished apps (none today) show a neutral tag ("Uso interno" / "Internal use") instead of store links.
 - AC7: External links open in a new tab with `rel="noopener noreferrer"` and an accessible label ("Fieldy on Google Play").
 
 ### R-08 · Experience timeline
@@ -84,7 +84,7 @@ Each requirement has acceptance criteria (AC). A task is done when its ACs pass.
 - AC3: The three "proof" areas (Mobile, Backend, AI) come first and are visually stronger.
 
 ### R-10 · AI in engineering
-- AC1: Explains how AI is used daily, in 3–4 blocks: Assistants (Copilot, Claude Code, Cursor) · MCP servers (Jira, Figma, GitHub, Context7) · Reusable skills keeping the team LLM-agnostic · Automation (n8n + local LLM pipeline).
+- AC1: Explains how AI is used daily, in 5 blocks: Spec Driven Development (spec as source of truth; used ~1 year at Casas Bahia Pay and personal projects) · Assistants (Copilot, Claude Code, Cursor) · MCP servers (Jira, Figma, GitHub, Context7) · Reusable skills keeping the team LLM-agnostic · Automation (n8n + local LLM pipeline).
 - AC2: Contains the n8n case: XML folders → JSON → Llama 3.2 on Ollama filters vehicle records → import into PostgreSQL.
 - AC3: Closing line: "IA não substitui o engenheiro, ela multiplica o que um bom engenheiro entrega."
 - AC4: Uses the purple AI accent.
@@ -105,7 +105,7 @@ Each requirement has acceptance criteria (AC). A task is done when its ACs pass.
 
 | ID | Requirement | Acceptance |
 |----|-------------|-----------|
-| NF-01 | Performance | Lighthouse ≥ 95 (mobile) for Performance; LCP < 2.0 s on 4G; total JS < 120 KB gzip on first load |
+| NF-01 | Performance | Lighthouse ≥ 95 (mobile) for Performance; LCP < 2.0 s on 4G. No separate JS size budget (Next 16 + React 19 alone ship ~176 KB; Lighthouse is the gate) |
 | NF-02 | Accessibility | Lighthouse ≥ 95; keyboard-only navigation works; visible focus; skip-to-content link; semantic landmarks |
 | NF-03 | SEO | Lighthouse SEO 100; title/description per locale; Open Graph + Twitter card image (1200×630); `sitemap.xml`; `robots.txt`; JSON-LD `Person` |
 | NF-04 | Motion | All animations respect `prefers-reduced-motion: reduce` (no movement, only instant state changes) |

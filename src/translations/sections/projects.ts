@@ -83,13 +83,13 @@ export const pt: ProjectsDict = {
       company: "Invillia, alocado na Casas Bahia Pay",
       oneLiner:
         "Cartão de crédito com limite garantido: o cliente aporta um valor que vira limite e rende enquanto aplicado.",
-      highlight: "200 mil+ cartões virtuais emitidos",
+      highlight: "+200 mil usuários com cartão virtual emitido pelo app",
       context:
         "Fintech do grupo Casas Bahia, squad de Cartão de Crédito. Responsável pela frente mobile, participando de negócio, refinamentos e estimativas.",
       solution:
         "Contratação do cartão com limite garantido e do novo cartão de crédito; gerenciamento do cartão; acompanhamento do rendimento; solicitação do cartão físico; pagamento via QR Code PIX; melhorias em faturas; testes unitários.",
       ai: "Copilot (VS Code e CLI), servidores MCP (Jira, Figma, GitHub, Context7) e skills reutilizáveis mantendo o time agnóstico de LLM.",
-      impact: "200 mil+ cartões virtuais emitidos.",
+      impact: "+200 mil usuários com cartão virtual emitido pelo app.",
     },
     fieldy: {
       name: "Fieldy",
@@ -201,13 +201,13 @@ export const en: typeof pt = {
       company: "Invillia, assigned to Casas Bahia Pay",
       oneLiner:
         "Secured credit card: the customer deposits an amount that becomes the card limit and earns yield while invested.",
-      highlight: "200k+ virtual cards issued",
+      highlight: "200k+ users with a virtual card issued through the app",
       context:
         "Fintech of the Casas Bahia group, Credit Card squad. Owned the mobile front, taking part in business meetings, refinements and estimates.",
       solution:
         "Sign-up for the secured card and the new credit card; card management; yield tracking; physical card requests; PIX QR Code payments; bill improvements; unit tests.",
       ai: "Copilot (VS Code and CLI), MCP servers (Jira, Figma, GitHub, Context7) and reusable skills that keep the team LLM-agnostic.",
-      impact: "200k+ virtual cards issued.",
+      impact: "200k+ users with a virtual card issued through the app.",
     },
     fieldy: {
       name: "Fieldy",

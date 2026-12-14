@@ -40,7 +40,7 @@ Format per card: **one-liner** (card) + **Context / Challenge / Solution / Nativ
 ### Casas Bahia Pay · Cartão de Crédito (featured)
 - Company: Invillia, alocado na Casas Bahia Pay · 2025 – 2026 · Mobile
 - One-liner: Cartão de crédito com limite garantido: o cliente aporta um valor que vira limite e rende enquanto aplicado.
-- Highlight: **200 mil+ cartões virtuais emitidos**
+- Highlight: **+200 mil usuários com cartão virtual emitido pelo app** (EN: 200k+ users with a virtual card issued through the app)
 - Contexto: Fintech do grupo Casas Bahia, squad de Cartão de Crédito. Responsável pela frente mobile, participando de negócio, refinamentos e estimativas.
 - Solução: contratação do cartão com limite garantido e do novo cartão de crédito; gerenciamento do cartão; acompanhamento do rendimento; solicitação do cartão físico; pagamento via QR Code PIX; melhorias em faturas; testes unitários.
 - IA: Copilot (VS Code e CLI), servidores MCP (Jira, Figma, GitHub, Context7) e skills reutilizáveis mantendo o time agnóstico de LLM.
@@ -90,9 +90,10 @@ Format per card: **one-liner** (card) + **Context / Challenge / Solution / Nativ
 - Links: none.
 
 ### ControlKM · Gestão de frota e equipe externa
-- Company: Ineltec · 2021 – 2022 · Mobile · Backend · tag "Uso interno"
+- Company: Ineltec · 2021 – 2022 · Mobile · Backend
 - One-liner: Frota, quilometragem, localização da equipe externa, tarefas e visitas, feito com o time de logística.
 - Stack: Flutter, Node.js, PM2.
+- Links: [Google Play](https://play.google.com/store/apps/details?id=com.ineltec.appkms&hl=pt_BR) (not on the App Store).
 
 ## Experience
 
@@ -108,10 +109,13 @@ Exactly the CLAUDE.md "Competências" list, grouped. Order: Mobile, Backend, IA 
 
 Title: **IA não substitui o engenheiro. Ela multiplica.** / **AI doesn't replace the engineer. It multiplies.**
 
-1. **Assistentes no dia a dia** — GitHub Copilot (VS Code e CLI), Claude Code e Cursor para implementar, revisar e testar mais rápido.
-2. **MCP: contexto real para a IA** — servidores MCP conectados a Jira/Atlassian, Figma, GitHub e Context7: a IA lê a tarefa, o design e a documentação atual da biblioteca.
-3. **Skills reutilizáveis** — instruções compartilhadas pelo time, mantendo o fluxo agnóstico de LLM.
-4. **Automação com n8n + LLM local** — fluxo que lê pastas de XML, converte para JSON, usa Llama 3.2 no Ollama para identificar os arquivos com dados de veículos e importa só esses no PostgreSQL. Rodando local, sem enviar dados para fora.
+1. **Spec Driven Development** — há 1 ano a spec é a fonte da verdade: requisitos com critérios de aceite, design e tarefas vêm antes do código; a IA implementa a partir da spec e a revisão confere contra ela. Uso na Casas Bahia Pay (Invillia) e em projetos pessoais, incluindo este site.
+2. **Assistentes no dia a dia** — GitHub Copilot (VS Code e CLI), Claude Code e Cursor para implementar, revisar e testar mais rápido.
+3. **MCP: contexto real para a IA** — servidores MCP conectados a Jira/Atlassian, Figma, GitHub e Context7: a IA lê a tarefa, o design e a documentação atual da biblioteca.
+4. **Skills reutilizáveis** — instruções compartilhadas pelo time, mantendo o fluxo agnóstico de LLM.
+5. **Automação com n8n + LLM local** — fluxo que lê pastas de XML, converte para JSON, usa Llama 3.2 no Ollama para identificar os arquivos com dados de veículos e importa só esses no PostgreSQL. Rodando local, sem enviar dados para fora.
+
+Layout: 3 + 2 on desktop; 2 + 2 + 1 (last block full width) on tablet; stacked on mobile.
 
 Pipeline diagram labels: `XML` → `JSON` → `Llama 3.2 · Ollama` → `Veículos` → `PostgreSQL`.
 

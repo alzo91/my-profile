@@ -5,7 +5,7 @@ import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import type { SectionProps } from "./types";
 
-/** 07 · AI in engineering: purple accent, 4 blocks, n8n pipeline, closing line (R-10). */
+/** 07 · AI in engineering: purple accent, 5 blocks (3 + 2 on desktop), n8n pipeline, closing line (R-10). */
 export function AiEngineering({ dict }: SectionProps) {
   const d = dict.ai;
   return (
@@ -26,9 +26,15 @@ export function AiEngineering({ dict }: SectionProps) {
         titleId="ai-title"
         tone="ai"
       />
-      <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
         {d.blocks.map((block, i) => (
-          <Reveal as="li" key={block.title} index={i} className="flex">
+          <Reveal
+            as="li"
+            key={block.title}
+            index={i}
+            // 3 + 2 on desktop; the odd last block spans the row on tablets.
+            className="flex sm:last:col-span-2 lg:col-span-2 lg:last:col-span-3 lg:[&:nth-child(4)]:col-span-3"
+          >
             <Card className="flex-1 p-5">
               <p aria-hidden className="mb-3 font-mono text-xs text-ai">
                 {String(i + 1).padStart(2, "0")}

@@ -43,3 +43,6 @@ next-env.d.ts
 # Playwright
 /test-results/
 /playwright-report/
+
+# private notes for Claude Code (never commit)
+CLAUDE.local.md

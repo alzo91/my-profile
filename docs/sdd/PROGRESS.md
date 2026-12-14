@@ -62,27 +62,32 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - `tasks.json`: T-0.3 (repo + Pages) and T-1.3 (CI + deploy) moved to **done**. `05-tasks.md` checkboxes now mirror `tasks.json`.
 - Spec synced with reality: `03-architecture.md` §2 (base path `/my-profile`, env vars) and §8 (Lighthouse not in CI yet); decision log updated.
 
+### Answers applied (2026-12-14)
+- JS budget: no separate size budget; Lighthouse ≥ 95 is the gate (NF-01 updated).
+- **SDD block** (T-4.11 done): first of 5 blocks in section 07, 3 + 2 on desktop, 2 + 2 + 1 on tablet. "Spec Driven Development" added to Skills › Arquitetura.
+- Mobile: keep "8+ anos" and the Ineltec era from 2017 (studies mid-2017, first professional app 2018).
+- **ControlKM** now links to Google Play; the "Uso interno" tag is unused.
+- Casas Bahia Pay wording → "+200 mil usuários com cartão virtual emitido pelo app" (card highlight, impact and Experience).
+- Connectacidade and Untapped Solution become cards (T-4.12, T-4.13, waiting on data).
+- **Privacy finding:** the repo is public, and `CLAUDE.md` had Casas Bahia Pay money values. They moved to the git-ignored `CLAUDE.local.md`. The **résumé PDF served by the site** (`public/resume/`) and `assets/` still say "R$ 2,4 milhões aportados" (T-6.7).
+
 ## Next steps (in order)
 
-1. **Answer the open questions below** (they change copy/spec).
-2. **SDD block in section 07 (AI in engineering)** — new task T-4.11. Proposal: add "Spec Driven Development" as the first or last block (spec = source of truth, AI agents implement in parallel, review against acceptance criteria; "este site foi feito assim", linking to `docs/sdd/` once the repo is public). Section goes from 4 to 5 blocks → new layout (e.g. 3 + 2). Optionally add "Spec Driven Development" to Skills › Arquitetura.
-3. **Reduced-motion audit** (T-5.3): e2e already asserts no infinite animations with reduced motion; still check entrance fades/count-up by hand.
-4. **Lighthouse CI** in the workflow (T-6.3), with the budget decided in open question 1.
-5. **Responsive pass** at 360 / 390 / 768 / 1024 / 1280 / 1440 (T-6.4).
-6. **Content review** by Alisson, PT and EN (T-6.5).
-7. **Repo name:** confirm `my-profile` or rename to `profile` (Settings → rename; base path follows). Then add the URL to LinkedIn.
+1. **T-6.7 privacy:** new résumé PDF without R$ values (Alisson); remove or replace `assets/…Experiencias e Projetos.pdf`; decide whether to rewrite git history.
+2. **T-6.6:** rename the repo to `profile` → site at `/profile`. Then add the URL to LinkedIn.
+3. **T-4.12 / T-4.13:** Connectacidade and Untapped Solution cards (data from Alisson).
+4. **Reduced-motion audit** (T-5.3): e2e already asserts no infinite animations with reduced motion; still check entrance fades/count-up by hand.
+5. **Lighthouse CI** in the workflow (T-6.3): assert ≥ 95 perf/a11y/best-practices, 100 SEO.
+6. **Responsive pass** at 360 / 390 / 768 / 1024 / 1280 / 1440 (T-6.4).
+7. **Content review** by Alisson, PT and EN (T-6.5).
 
 ## Open questions for Alisson
 
-1. **JS budget.** Spec says ≤ 120 KB gzip first-load JS. Next 16 + React 19 alone ship ~176 KB (even the near-empty `/` page); our code adds ~5 KB. Proposal: "site code adds ≤ 20 KB over the framework" + Lighthouse ≥ 95.
-2. **SDD in section 07:** used at work (e.g. Invillia/Casas Bahia) or only in this project? First or last block?
-3. **Copy written by the agents** (spec had none) — confirm or replace:
-   - Section titles: Experience "2009 → hoje", Skills "Ferramentas com que entrego", Certifications "Estudo contínuo em arquitetura".
-   - Casas Bahia Pay project card repeats "200 mil+ cartões virtuais emitidos" as IMPACTO; Experience also mentions it. Keep, or remove everywhere?
-   - Experience shows the business domain per job instead of onsite/remote (CLAUDE.md has mode only for Pasquali).
-4. **Mobile start date:** timeline and era label say "Mobile (2017–)" from Ineltec jul/2017; you said React Native since 2018. Change to 2018?
-5. **ControlKM:** counted in "5+ apps nas lojas", but CLAUDE.md and its card say internal use (APK). Fix one or the other.
-6. **New names** (Connectacidade, Untapped Solution app): internal only for now; should either become a project card?
+1. **Section titles written by the agents:** Experience "2009 → hoje", Skills "Ferramentas com que entrego", Certifications "Estudo contínuo em arquitetura". Keep?
+2. **Experience** shows the business domain per job instead of onsite/remote. OK?
+3. **ShareThis** (personal study app, Google Play only): project card too?
+4. **Connectacidade / Untapped Solution:** description, period, stack, store links, your role.
+5. **Résumé PDF:** remove "R$ 2,4 milhões aportados" (NDA). Also lists "RAG" (site says "pipeline com LLM") and ControlKM as "uso interno".
 
 ## Known notes
 

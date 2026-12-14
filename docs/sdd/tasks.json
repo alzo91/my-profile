@@ -362,10 +362,36 @@
       "requirements": [
         "R-10"
       ],
-      "story": "Shows how AI output stays under control: the spec is the source of truth, AI agents implement against it and the work is reviewed against acceptance criteria. This site is the proof (docs/sdd/). Waiting on: used at work or only here? first or last block?",
-      "status": "pending",
+      "story": "Shows how AI output stays under control: the spec is the source of truth, AI implements from it and review checks against acceptance criteria. Alisson has used it for about a year at Casas Bahia Pay (Invillia) and in personal projects, including this site. Added as the first of 5 blocks (3 + 2 on desktop).",
+      "status": "done",
       "createdAt": "2026-12-13T03:00:00.000Z",
-      "updatedAt": "2026-12-13T03:00:00.000Z",
+      "updatedAt": "2026-12-14T15:00:00.000Z",
+      "finishedAt": "2026-12-14T15:00:00.000Z"
+    },
+    {
+      "id": "T-4.12",
+      "phase": "4",
+      "title": "Project card: Connectacidade (freelance)",
+      "requirements": [
+        "R-07"
+      ],
+      "story": "Connectacidade is one of the store apps behind \"5+ apps\" but has no card. A card with context, challenge, solution, stack and store links turns the number into proof. Waiting on Alisson: description, period, stack, store links.",
+      "status": "pending",
+      "createdAt": "2026-12-14T15:00:00.000Z",
+      "updatedAt": "2026-12-14T15:00:00.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-4.13",
+      "phase": "4",
+      "title": "Project card: Untapped Solution app",
+      "requirements": [
+        "R-07"
+      ],
+      "story": "Same as T-4.12 for the Untapped Solution app. Waiting on Alisson: description, period, stack, store links, client relationship.",
+      "status": "pending",
+      "createdAt": "2026-12-14T15:00:00.000Z",
+      "updatedAt": "2026-12-14T15:00:00.000Z",
       "finishedAt": null
     },
     {
@@ -466,6 +492,32 @@
       "status": "pending",
       "createdAt": "2026-12-13T00:25:03.000Z",
       "updatedAt": "2026-12-13T00:25:03.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.6",
+      "phase": "6",
+      "title": "Rename the repository to profile (site at /profile)",
+      "requirements": [
+        "NF-06"
+      ],
+      "story": "A shorter URL to share on LinkedIn. The base path follows the repo name in CI, so only docs and links change.",
+      "status": "pending",
+      "createdAt": "2026-12-14T15:00:00.000Z",
+      "updatedAt": "2026-12-14T15:00:00.000Z",
+      "finishedAt": null
+    },
+    {
+      "id": "T-6.7",
+      "phase": "6",
+      "title": "Remove confidential data from the public repo and the résumé PDF",
+      "requirements": [
+        "NF-08"
+      ],
+      "story": "The repository is public. Casas Bahia Pay money values (NDA) were in CLAUDE.md and are still in the résumé PDF served by the site and in assets/. Clean the files, replace the PDF and decide on rewriting git history.",
+      "status": "pending",
+      "createdAt": "2026-12-14T15:00:00.000Z",
+      "updatedAt": "2026-12-14T15:00:00.000Z",
       "finishedAt": null
     },
     {
