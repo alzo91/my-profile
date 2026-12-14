@@ -155,7 +155,7 @@ Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asteris
 ## Respostas (2026-12-14)
 
 - Orçamento de JS: sem limite próprio; Lighthouse ≥ 95 é o critério (o Alisson testou e a nota está boa).
-- Spec Driven Development: há cerca de 1 ano, na Invillia/Casas Bahia Pay e em projetos pessoais (ShareThis, my-profile). Bloco em "IA na engenharia" e em Competências › Arquitetura.
+- Spec Driven Development: há cerca de 1 ano, na Invillia/Casas Bahia Pay e em projetos pessoais (ShareThis, este portfólio). Bloco em "IA na engenharia" e em Competências › Arquitetura.
 - ShareThis: app pessoal para estudar React Native (atualizações, testar bibliotecas). [Google Play](https://play.google.com/store/apps/details?id=com.sharethis&hl=pt_BR); não está na App Store.
 - Mobile: estudos desde meados de 2017, primeiro app profissional publicado em 2018. Manter "8+ anos em mobile".
 - Connectacidade e o app da Untapped Solution viram cards de projeto (dados pendentes).

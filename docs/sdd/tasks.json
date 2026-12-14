@@ -61,7 +61,7 @@
     {
       "id": "T-0.3",
       "phase": "0",
-      "title": "Create the GitHub repository (alzo91/my-profile) and enable Pages with GitHub Actions",
+      "title": "Create the GitHub repository (alzo91/profile, first named my-profile) and enable Pages with GitHub Actions",
       "requirements": [
         "NF-06"
       ],
@@ -502,10 +502,10 @@
         "NF-06"
       ],
       "story": "A shorter URL to share on LinkedIn. The base path follows the repo name in CI, so only docs and links change.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-14T15:00:00.000Z",
-      "updatedAt": "2026-12-14T15:00:00.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-14T15:30:00.000Z",
+      "finishedAt": "2026-12-14T15:30:00.000Z"
     },
     {
       "id": "T-6.7",
