@@ -175,7 +175,9 @@ export const projects: Project[] = [
     nativeModule: false,
     chips: ["flutter", "nodejs", "pm2"],
     stack: ["flutter", "nodejs", "pm2"],
-    links: {},
-    internal: true,
+    links: {
+      googlePlay:
+        "https://play.google.com/store/apps/details?id=com.ineltec.appkms&hl=pt_BR",
+    },
   },
 ];

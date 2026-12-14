@@ -84,7 +84,7 @@ Content is data, components are presentation (NF-07). Language-neutral facts liv
 | `nativeModule` | boolean | `true` (filter "Native modules") |
 | `stack` | list of skill ids | `react-native, nestjs, prisma, aws-lambda…` |
 | `links` | `{ googlePlay?, appStore?, web? }` | store URLs |
-| `distribution` | `stores` / `internal` / `web` | `internal` for ControlKM |
+| `distribution` | `stores` / `internal` / `web` | `internal?: true` (no app uses it today; ControlKM is on Google Play) |
 | `highlight` | translation key (optional) | `projects.fieldy.highlight` → "10.000+ itens no carrinho" |
 | text | translation keys | `name, oneLiner, context, challenge, solution, native, impact` |
 
@@ -137,4 +137,4 @@ Pull requests run steps 1–5 without deploying.
 - No component imports raw hex colors (lint rule or review checklist).
 - No `any`; strict TS.
 - Every interactive element reachable by keyboard; tested in Playwright.
-- First-load JS budget 120 KB gzip (checked in CI from build output).
+- No first-load JS size budget (decision 2026-12-14): Lighthouse ≥ 95 is the gate.

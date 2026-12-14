@@ -48,6 +48,13 @@ Task status lives in [`tasks.json`](tasks.json) (versioned with the repo). Edit 
 | 2026-12-13 | Flow: branch + PR; merge when CI (lint, typecheck, unit, build, e2e) is green; `main` deploys | `main` is production. |
 | 2026-12-14 | No `.env` / no secrets; `NEXT_PUBLIC_BASE_PATH` is the only env var | Static site with no backend. Security check before publishing. |
 | 2026-12-14 | `05-tasks.md` checkboxes mirror `tasks.json` | Avoids the two files contradicting each other. |
+| 2026-12-14 | **No separate JS size budget**; Lighthouse ≥ 95 is the gate (NF-01) | Alisson ran Lighthouse and the scores are good; the framework alone exceeds 120 KB. |
+| 2026-12-14 | **Spec Driven Development** block added first in section 07 (5 blocks, 3 + 2); SDD also in Skills › Arquitetura | Used ~1 year at Casas Bahia Pay (Invillia) and in personal projects (ShareThis, this site). |
+| 2026-12-14 | Keep **"8+ anos em mobile"** and the Ineltec era from 2017 | Mobile studies from mid-2017; first professional app released in 2018. |
+| 2026-12-14 | **ControlKM** is on Google Play (not internal); no project uses the "Uso interno" tag now | Store link provided by Alisson. |
+| 2026-12-14 | Casas Bahia Pay wording: **"+200 mil usuários com cartão virtual emitido pelo app"** | Supersedes "200 mil+ cartões virtuais emitidos". |
+| 2026-12-14 | **Connectacidade** and the **Untapped Solution** app get project cards (T-4.12, T-4.13) | Supersedes "app names stay internal". |
+| 2026-12-14 | Repo is public: confidential notes go in **`CLAUDE.local.md`** (git-ignored), never in tracked files | Casas Bahia Pay money values were found in `CLAUDE.md` and in the résumé PDF (T-6.7). |
 
 ## Open items
 

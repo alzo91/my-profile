@@ -28,7 +28,7 @@ export const pt = {
       meta: "Fintech · squad de Cartão de Crédito",
       bullets: [
         "Responsável pela frente mobile do squad, participando de negócio, refinamentos e estimativas.",
-        "Contratação do cartão com limite garantido e do novo cartão de crédito: 200 mil+ cartões virtuais emitidos.",
+        "Contratação do cartão com limite garantido e do novo cartão de crédito: +200 mil usuários com cartão virtual emitido pelo app.",
         "Gerenciamento do cartão, rendimento, cartão físico, pagamento via QR Code PIX e faturas, com testes unitários.",
         "IA no fluxo do time: GitHub Copilot (VS Code e CLI), servidores MCP (Jira, Figma, GitHub, Context7) e skills reutilizáveis agnósticas de LLM.",
       ],
@@ -56,7 +56,7 @@ export const pt = {
       role: "Mobile Engineer",
       meta: "Segurança patrimonial, RH e logística",
       bullets: [
-        "Ciclo completo de 3 apps, da arquitetura à publicação: Rondaweb Patrol e Pontualle (React Native, nas lojas) e ControlKM (Flutter).",
+        "Ciclo completo de 3 apps, da arquitetura à publicação: Rondaweb Patrol e Pontualle (React Native, nas lojas) e ControlKM (Flutter, na Google Play).",
         "Arquitetura offline-first com sincronização automática e Native Module Android que inicia o app quando o aparelho liga.",
         "Monitor Rondaweb em tempo real com Socket.IO e 2 APIs REST em Node.js com PM2 on-premise.",
         "Plataforma interna em React, APIs Java, legado PHP, migração de servidores CentOS e PostgreSQL com backups via cron.",
@@ -102,7 +102,7 @@ export const en: typeof pt = {
       meta: "Fintech · Credit Card squad",
       bullets: [
         "Owned the squad's mobile front, taking part in business meetings, refinements and estimates.",
-        "Sign-up flows for the secured-limit card and the new credit card: 200k+ virtual cards issued.",
+        "Sign-up flows for the secured-limit card and the new credit card: 200k+ users with a virtual card issued through the app.",
         "Card management, yield tracking, physical card requests, PIX QR Code payments and invoices, with unit tests.",
         "AI in the team workflow: GitHub Copilot (VS Code and CLI), MCP servers (Jira, Figma, GitHub, Context7) and reusable, LLM-agnostic skills.",
       ],
@@ -130,7 +130,7 @@ export const en: typeof pt = {
       role: "Mobile Engineer",
       meta: "Property security, HR and logistics",
       bullets: [
-        "Full cycle of 3 apps, from architecture to release: Rondaweb Patrol and Pontualle (React Native, in the stores) and ControlKM (Flutter).",
+        "Full cycle of 3 apps, from architecture to release: Rondaweb Patrol and Pontualle (React Native, in the stores) and ControlKM (Flutter, on Google Play).",
         "Offline-first architecture with automatic sync, and an Android Native Module that starts the app when the device boots.",
         "Real-time Monitor Rondaweb with Socket.IO, plus 2 Node.js REST APIs on PM2, on-premise.",
         "Internal React platform, Java APIs, PHP legacy, CentOS server migration and PostgreSQL with cron backups.",
