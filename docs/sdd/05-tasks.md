@@ -68,6 +68,6 @@ Phases are ordered; tasks inside a phase can run in parallel unless noted. Each 
 - Custom domain (e.g. `alissonzotarelli.dev`).
 - Project detail pages (`/[locale]/projects/[slug]`) with screenshots, if authorized.
 - GitHub repositories / side projects section.
-- EN resume PDF.
+- ~~EN resume PDF.~~ Done 2026-12-14: one PDF per locale.
 - Cookie-less analytics (e.g. GoatCounter or Plausible).
 - Blog / technical notes.

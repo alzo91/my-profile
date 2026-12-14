@@ -1,4 +1,5 @@
 import { basePath, withBase } from "@/utils/base-path";
+import type { Locale } from "@/utils/i18n";
 
 /** Language-neutral personal facts. Copy that people read lives in src/translations. */
 export const profile = {
@@ -9,7 +10,11 @@ export const profile = {
   githubUser: "alzo91",
   /** Absolute URL of the site root, base path included, no trailing slash. */
   siteUrl: `https://alzo91.github.io${basePath}`,
-  resumePath: withBase("/resume/alisson-zotarelli-cv-pt-br.pdf"),
+  /** Résumé PDF in the page's language (R-12). */
+  resumePath: {
+    "pt-br": withBase("/resume/alisson-zotarelli-resume-pt-br.pdf"),
+    en: withBase("/resume/alisson-zotarelli-resume-en.pdf"),
+  } satisfies Record<Locale, string>,
   location: "Campinas - SP",
 } as const;
 

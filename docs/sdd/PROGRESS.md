@@ -70,11 +70,12 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - Casas Bahia Pay wording → "+200 mil usuários com cartão virtual emitido pelo app" (card highlight, impact and Experience).
 - Connectacidade and Untapped Solution become cards (T-4.12, T-4.13, waiting on data).
 - **Repo renamed** to `alzo91/profile` (T-6.6): site at https://alzo91.github.io/profile/; the old `/my-profile/` URL is gone.
+- **Résumé per locale:** new PT-BR and EN PDFs from Alisson (checked: no R$ values); the download button follows the page language; e2e checks both. Old PDF removed from the site.
 - **Privacy finding:** the repo is public, and `CLAUDE.md` had Casas Bahia Pay money values. They moved to the git-ignored `CLAUDE.local.md`. The **résumé PDF served by the site** (`public/resume/`) and `assets/` still say "R$ 2,4 milhões aportados" (T-6.7).
 
 ## Next steps (in order)
 
-1. **T-6.7 privacy:** new résumé PDF without R$ values (Alisson); remove or replace `assets/…Experiencias e Projetos.pdf`; decide whether to rewrite git history.
+1. **T-6.7 privacy:** new résumés published (no R$ values); old PDF kept local only (`assets/Experiencias-Projetos.pdf`, git-ignored). Still open: rewrite git history?
 2. **Add the URL to LinkedIn:** https://alzo91.github.io/profile/ (T-6.6 rename done).
 3. **T-4.12 / T-4.13:** Connectacidade and Untapped Solution cards (data from Alisson).
 4. **Reduced-motion audit** (T-5.3): e2e already asserts no infinite animations with reduced motion; still check entrance fades/count-up by hand.
@@ -88,11 +89,12 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 2. **Experience** shows the business domain per job instead of onsite/remote. OK?
 3. **ShareThis** (personal study app, Google Play only): project card too?
 4. **Connectacidade / Untapped Solution:** description, period, stack, store links, your role.
-5. **Résumé PDF:** remove "R$ 2,4 milhões aportados" (NDA). Also lists "RAG" (site says "pipeline com LLM") and ControlKM as "uso interno".
+5. **Site vs new résumé:** the résumé says English **advanced (C1)**, the site says intermediate; résumé LinkedIn is `alisson-zotarelli-72188456`, the site uses `alisson-zotarelli`; résumé headline is "Senior Full Stack Developer" with **13+ years** in software. Align the site?
+6. **Git history:** rewrite it to drop the old NDA figures (force-push to `main`)?
 
 ## Known notes
 
 - `robots.txt` is served at `/profile/robots.txt`; crawlers only read it at the domain root, so it has no effect on a project site (the sitemap can be submitted in Search Console instead).
-- Résumé link always points to the PT-BR PDF (`profile.resumePath`), also on `/en/`.
+- Résumé link follows the locale (`profile.resumePath[locale]`): `alisson-zotarelli-resume-pt-br.pdf` / `-en.pdf`. Sources in `assets/Resume-alzo-*.pdf`.
 - Content model deviations from `03-architecture.md` §4 (accepted): stack chips are plain labels (not skill ids); project periods are years; `internal?: true` instead of `distribution`; certification titles stored in content (same in both locales).
 - `npm install` warns about blocked install scripts (npm 11); the build is unaffected.

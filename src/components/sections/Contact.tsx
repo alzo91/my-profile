@@ -8,7 +8,7 @@ import { profile } from "@/content/profile";
 import type { SectionProps } from "./types";
 
 /** 09 · Contact: e-mail + copy, LinkedIn, resume. No phone, no form (R-12). */
-export function Contact({ dict }: SectionProps) {
+export function Contact({ locale, dict }: SectionProps) {
   const d = dict.contact;
   const common = dict.common;
   return (
@@ -53,7 +53,11 @@ export function Contact({ dict }: SectionProps) {
           {common.linkedin}
           <ArrowUpRight aria-hidden strokeWidth={1.5} className="size-4" />
         </ButtonLink>
-        <ButtonLink href={profile.resumePath} download variant="secondary">
+        <ButtonLink
+          href={profile.resumePath[locale]}
+          download
+          variant="secondary"
+        >
           <Download aria-hidden strokeWidth={1.5} className="size-4" />
           {common.resume.download}
         </ButtonLink>
