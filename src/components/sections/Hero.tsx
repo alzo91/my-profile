@@ -9,7 +9,7 @@ import type { SectionProps } from "./types";
  * Hero (R-04, 02-design.md §3.2). Shown immediately (no scroll reveal, it holds the
  * LCP text); only the illustration has its intro fade.
  */
-export function Hero({ dict }: SectionProps) {
+export function Hero({ locale, dict }: SectionProps) {
   const { hero, common } = dict;
 
   return (
@@ -45,7 +45,11 @@ export function Hero({ dict }: SectionProps) {
               {common.linkedin}
               <ArrowUpRight aria-hidden className="size-4" strokeWidth={1.5} />
             </ButtonLink>
-            <ButtonLink href={profile.resumePath} download variant="ghost">
+            <ButtonLink
+              href={profile.resumePath[locale]}
+              download
+              variant="ghost"
+            >
               <Download aria-hidden className="size-4" strokeWidth={1.5} />
               {common.resume.download}
             </ButtonLink>

@@ -515,9 +515,9 @@
         "NF-08"
       ],
       "story": "The repository is public. Casas Bahia Pay money values (NDA) were in CLAUDE.md and are still in the résumé PDF served by the site and in assets/. Clean the files, replace the PDF and decide on rewriting git history.",
-      "status": "pending",
+      "status": "doing",
       "createdAt": "2026-12-14T15:00:00.000Z",
-      "updatedAt": "2026-12-14T15:00:00.000Z",
+      "updatedAt": "2026-12-14T18:00:00.000Z",
       "finishedAt": null
     },
     {
@@ -556,13 +556,13 @@
     {
       "id": "T-v2.4",
       "phase": "v2",
-      "title": "EN resume PDF",
+      "title": "EN resume PDF (résumé download follows the locale)",
       "requirements": [],
       "story": "International recruiters need the resume in English.",
-      "status": "pending",
+      "status": "done",
       "createdAt": "2026-12-13T00:25:03.000Z",
-      "updatedAt": "2026-12-13T00:25:03.000Z",
-      "finishedAt": null
+      "updatedAt": "2026-12-14T18:00:00.000Z",
+      "finishedAt": "2026-12-14T18:00:00.000Z"
     },
     {
       "id": "T-v2.5",

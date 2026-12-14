@@ -97,6 +97,29 @@ for (const locale of locales) {
       await expect(html).toHaveAttribute("data-theme", "light");
     });
 
+    test("résumé download follows the page language", async ({
+      page,
+      request,
+    }) => {
+      await open(page, locale);
+      const file =
+        locale === "en"
+          ? "alisson-zotarelli-resume-en.pdf"
+          : "alisson-zotarelli-resume-pt-br.pdf";
+      const links = page.getByRole("link", {
+        name: dict.common.resume.download,
+      });
+      await expect(links).toHaveCount(2); // Hero and Contact
+      for (const href of await links.evaluateAll((els) =>
+        els.map((el) => el.getAttribute("href") ?? ""),
+      )) {
+        expect(href.endsWith(`/resume/${file}`)).toBe(true);
+        const res = await request.get(new URL(href, page.url()).toString());
+        expect(res.status()).toBe(200);
+        expect(res.headers()["content-type"]).toContain("pdf");
+      }
+    });
+
     test("locale switch goes to the other language", async ({ page }) => {
       await open(page, locale);
       const other = locale === "pt-br" ? "en" : "pt-br";

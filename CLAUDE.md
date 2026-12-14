@@ -143,7 +143,7 @@ Linux (CentOS), Apache/Tomcat, PHP, PostgreSQL, redes, VoIP com Elastix (Asteris
 - n8n: fluxo lê pastas de XML → converte para JSON → Llama 3.2 via Ollama filtra os XMLs com dados de veículos → importa no PostgreSQL. Sem RAG: chamar de "pipeline com LLM (n8n + Ollama)".
 - GitHub: o repositório deste portfólio é **público** (exigência do GitHub Pages no plano gratuito). Nada confidencial entra no repo: use `CLAUDE.local.md` (ignorado pelo git).
 - Tema: segue o sistema, escuro como padrão; toggle claro/escuro.
-- Currículo em PDF para download; o telefone pode ficar no PDF (as páginas do site não mostram telefone).
+- Currículo em PDF para download, um por idioma (`public/resume/alisson-zotarelli-resume-{pt-br,en}.pdf`, fontes em `assets/Resume-alzo-*.pdf`); o telefone pode ficar no PDF (as páginas do site não mostram telefone).
 - GitHub: usuário `alzo91`. LinkedIn confirmado. "8+ anos em mobile" mantido (React Native desde 2018).
 
 ## Números: informação interna (2026-12-13)

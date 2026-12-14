@@ -33,7 +33,7 @@ Follows the structure from the prompt, adapted to the App Router (`src/app` inst
 portfolio/
 ├─ docs/sdd/                    ← this spec
 ├─ public/
-│  ├─ resume/alisson-zotarelli-cv-pt-br.pdf
+│  ├─ resume/alisson-zotarelli-resume-{pt-br,en}.pdf   ← one per locale
 │  ├─ og/og-pt-br.png, og-en.png
 │  └─ favicon.svg, apple-touch-icon.png
 └─ src/

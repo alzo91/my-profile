@@ -94,7 +94,7 @@ Each requirement has acceptance criteria (AC). A task is done when its ACs pass.
 - AC2: Compact grid; issuer shown as text (no logos).
 
 ### R-12 · Contact
-- AC1: E-mail (mailto + "copy" button with confirmation), LinkedIn, resume download.
+- AC1: E-mail (mailto + "copy" button with confirmation), LinkedIn, resume download in the page's language (PT-BR PDF on `/pt-br/`, EN PDF on `/en/`).
 - AC2: No phone number in the site pages (the downloadable PDF may contain it).
 - AC3: No form (static site, no backend).
 
