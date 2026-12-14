@@ -72,26 +72,28 @@ Stack actually installed: **Next.js 16.5.1** (App Router, Turbopack, `output: 'e
 - **Repo renamed** to `alzo91/profile` (T-6.6): site at https://alzo91.github.io/profile/; the old `/my-profile/` URL is gone.
 - **Résumé per locale:** new PT-BR and EN PDFs from Alisson (checked: no R$ values); the download button follows the page language; e2e checks both. Old PDF removed from the site.
 - English level → **advanced (C1)**; LinkedIn → `https://www.linkedin.com/in/alisson-zotarelli-72188456` (site, JSON-LD, docs). Old local PDF deleted.
-- **Privacy finding:** the repo is public, and `CLAUDE.md` had Casas Bahia Pay money values. They moved to the git-ignored `CLAUDE.local.md`. The **résumé PDF served by the site** (`public/resume/`) and `assets/` still say "R$ 2,4 milhões aportados" (T-6.7).
+- **Privacy:** the repo is public. Casas Bahia Pay money values were in `CLAUDE.md` and in the old résumé PDF. Now: `CLAUDE.md` clean (NDA notes in git-ignored `CLAUDE.local.md`), old PDF removed from the site, `assets/` and disk. Only the **git history** still has them (T-6.7, decision pending).
+
+## Where we stopped (2026-12-14)
+
+Site live at **https://alzo91.github.io/profile/** with everything above (PRs #6–#10, all green). Alisson is **reviewing the live site** (PT and EN) and will bring feedback. Start the next session from that feedback.
 
 ## Next steps (in order)
 
-1. **T-6.7 privacy:** new résumés published (no R$ values); old PDF kept local only (`assets/Experiencias-Projetos.pdf`, git-ignored). Still open: rewrite git history?
-2. **Add the URL to LinkedIn:** https://alzo91.github.io/profile/ (T-6.6 rename done).
-3. **T-4.12 / T-4.13:** Connectacidade and Untapped Solution cards (data from Alisson).
-4. **Reduced-motion audit** (T-5.3): e2e already asserts no infinite animations with reduced motion; still check entrance fades/count-up by hand.
-5. **Lighthouse CI** in the workflow (T-6.3): assert ≥ 95 perf/a11y/best-practices, 100 SEO.
-6. **Responsive pass** at 360 / 390 / 768 / 1024 / 1280 / 1440 (T-6.4).
-7. **Content review** by Alisson, PT and EN (T-6.5).
+1. **Alisson's feedback** from reviewing the live site (T-6.5, doing): turn each point into a fix or a spec change.
+2. **Answer the open questions below**, then build T-4.12 / T-4.13 (and ShareThis, if yes).
+3. **T-6.7:** decide on rewriting git history (force-push to `main`) to drop the old NDA figures; then close T-6.7.
+4. **Can start without answers:** T-5.3 reduced-motion audit (check entrance fades and count-up by hand), T-6.3 Lighthouse CI (≥ 95 perf/a11y/best-practices, 100 SEO, on `/pt-br/` and `/en/`), T-6.4 responsive pass at 360 / 390 / 768 / 1024 / 1280 / 1440.
+5. **Launch:** add https://alzo91.github.io/profile/ to LinkedIn.
 
 ## Open questions for Alisson
 
-1. **Section titles written by the agents:** Experience "2009 → hoje", Skills "Ferramentas com que entrego", Certifications "Estudo contínuo em arquitetura". Keep?
-2. **Experience** shows the business domain per job instead of onsite/remote. OK?
+1. **Headline:** the résumé says "Senior Full Stack Developer" with 13+ years in software; the site says "Senior Software Engineer · Mobile · Fullstack · IA", 8+ years in mobile. Keep the site or align?
+2. **Connectacidade / Untapped Solution cards:** what the app does and for whom, period, your role, client (freelance?), stack, store links, one challenge solved.
 3. **ShareThis** (personal study app, Google Play only): project card too?
-4. **Connectacidade / Untapped Solution:** description, period, stack, store links, your role.
-5. **Headline:** the résumé says "Senior Full Stack Developer" with 13+ years in software; the site says "Senior Software Engineer · Mobile · Fullstack · IA", 8+ years in mobile. Align?
-6. **Git history:** rewrite it to drop the old NDA figures (force-push to `main`)?
+4. **Section titles written by the agents:** Experience "2009 → hoje", Skills "Ferramentas com que entrego", Certifications "Estudo contínuo em arquitetura". Keep?
+5. **Experience** shows the business domain per job instead of onsite/remote. OK?
+6. **Git history:** rewrite it to drop the old NDA figures? Irreversible; the repo is 2 days old.
 
 ## Known notes
 
