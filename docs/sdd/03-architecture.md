@@ -21,7 +21,8 @@
 - **Root `/`**: a static page with a tiny inline script that redirects by `navigator.language` (pt → `/pt-br/`, else `/en/`), plus `<noscript>` links and a `<link rel="canonical">` to `/pt-br/`.
 - **Images**: `images.unoptimized: true`; images are pre-sized SVG/WebP/AVIF in `public/`.
 - **Theme**: no cookies → `localStorage` + an inline script in `<head>` that sets `data-theme` before paint (prevents flash).
-- **Base path**: if the repo is `<user>.github.io`, no `basePath`. Any other repo name requires `basePath: '/<repo>'`. → repo is `alzo91.github.io`, so **no `basePath`**.
+- **Base path**: if the repo is `<user>.github.io`, no `basePath`. Any other repo name requires `basePath: '/<repo>'`. → repo is `alzo91/my-profile`, so the base path is **`/my-profile`**. CI derives it from the repo name and sets `NEXT_PUBLIC_BASE_PATH` (empty locally); `next.config.ts` and `src/utils/base-path.ts` read it. Renaming the repo changes the path with no code change. See [`docs/DEPLOY.md`](../DEPLOY.md).
+- **Environment**: no `.env` files and no secrets. The only variable is `NEXT_PUBLIC_BASE_PATH` (public by design; `NEXT_PUBLIC_*` values are inlined in the browser bundle, so never use that prefix for a secret). `.env*` stays in `.gitignore`.
 - Add an empty `.nojekyll` in the output so the `_next/` folder is served.
 
 ## 3. Folder structure
@@ -126,7 +127,7 @@ GitHub Actions workflow on push to `main`:
 2. Lint · typecheck · unit tests.
 3. `next build` (static export to `out/`).
 4. Playwright smoke + axe a11y on the built site.
-5. Lighthouse CI (assert ≥ 95 perf/a11y/best-practices, 100 SEO) on `/pt-br/` and `/en/`.
+5. Lighthouse CI (assert ≥ 95 perf/a11y/best-practices, 100 SEO) on `/pt-br/` and `/en/`. _(Not in the workflow yet: T-6.3.)_
 6. Upload `out/` and deploy to GitHub Pages.
 
 Pull requests run steps 1–5 without deploying.
